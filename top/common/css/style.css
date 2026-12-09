@@ -899,3 +899,8 @@ img.op-left, .work__visual img.op-left { object-position: left center; }
 }
 
 .footer__copy small { font-size: inherit; }
+
+/* SOBAモーダル：メモとGoogleマップを本文より先に（SPでスクロールしなくても目に入るように） */
+.soba-modal__detail .soba__memo { margin: 0 0 0 0.4rem; }
+.soba-modal__detail .soba__map { margin-top: 1.6rem; }
+.soba-modal__detail .soba__txt { margin-top: 2.4rem; padding-top: 2.4rem; border-top: 1px solid rgba(0, 0, 0, .1); }
