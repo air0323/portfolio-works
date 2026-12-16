@@ -925,7 +925,7 @@ img.op-left, .work__visual img.op-left { object-position: left center; }
   .biz-card--wide .biz-card__body { justify-content: center; }
 }
 /* 05 資料サムネイル */
-.biz-docs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0.6rem 0 0.4rem; }
+.biz-docs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin: 0.6rem 0 0.4rem; }
 .biz-docs figure { margin: 0; }
 .biz-docs img { display: block; width: 100%; aspect-ratio: 1.414 / 1; object-fit: cover; object-position: top; border: 1px solid var(--rule); background: #fff; box-shadow: 0 6px 14px rgba(35, 70, 107, .08); transition: transform .3s; }
 .biz-card:hover .biz-docs img { transform: translateY(-2px); }
@@ -936,3 +936,4 @@ img.op-left, .work__visual img.op-left { object-position: left center; }
 .tools img { width: 2rem; height: 2rem; object-fit: contain; flex-shrink: 0; }
 .cw__tags .tools { margin-left: auto; }
 @media (max-width: 759px) { .cw__tags .tools { margin-left: 0; width: 100%; } }
+@media (max-width: 759px) { .biz-docs { grid-template-columns: repeat(2, 1fr); } }
