@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<!-- 管理者アクセスの計測除外（?ga=off で除外／?ga=on で解除） -->
+<script>
+  (function () {
+    try {
+      var ga = new URLSearchParams(location.search).get('ga');
+      if (ga === 'off') localStorage.setItem('exclude_ga4', 'true');
+      if (ga === 'on') localStorage.removeItem('exclude_ga4');
+      if (localStorage.getItem('exclude_ga4') === 'true') window['ga-disable-G-2GGNEFVCCE'] = true;
+    } catch (e) {}
+  })();
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GGNEFVCCE"></script>
 <script>
@@ -61,6 +72,7 @@
                 <div><dt>目的</dt><dd>visumo導入・検証予算の確保（年間契約の承認依頼）</dd></div>
                 <div><dt>担当</dt><dd>企画設計／導入検討／コンテンツ構成／掲載導線設計／運用設計</dd></div>
                 <div><dt>形式</dt><dd>PDF・1ページ（約5.7MB）</dd></div>
+                <div><dt>作成ツール</dt><dd><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ppt.svg" alt="">PowerPoint</li></ul></dd></div>
               </dl>
               <div class="work__btns"><a class="btn" href="../common/pdf/ugc_plan.pdf" target="_blank" rel="noopener">PDFを見る</a><a class="btn" href="ugc.html">実績を見る</a></div>
             </div>
@@ -71,7 +83,8 @@
               <h3 class="doc__title">勤怠表・業務報告書</h3>
               <p class="doc__text">日々の出退勤・休憩・勤怠状況を入力し、実働時間、残業・深夜残業、休日稼働、有給消化などを月単位で集計する勤怠表と、業務内容・所感を記入する業務報告書を1枚にまとめたシートです。</p>
               <dl class="info">
-                <div><dt>形式</dt><dd>PDF・1ページ（A4／Excelで作成）</dd></div>
+                <div><dt>形式</dt><dd>PDF・1ページ（A4）</dd></div>
+                <div><dt>作成ツール</dt><dd><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/excel.svg" alt="">Excel</li><li><img width="20" height="20" src="../common/img/icon/sheets.svg" alt="">スプレッドシート</li></ul></dd></div>
               </dl>
               <div class="work__btns"><a class="btn" href="../common/pdf/attendance_report.pdf" target="_blank" rel="noopener">PDFを見る</a></div>
             </div>
@@ -85,6 +98,7 @@
               <dl class="info">
                 <div><dt>内容</dt><dd>発注数の算出／お客様の声から改善の優先順位づけ／品質とコストの改善／販売開始までの予定と進み具合</dd></div>
                 <div><dt>形式</dt><dd>PDF・5ページ（A4横）</dd></div>
+                <div><dt>作成ツール</dt><dd><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/excel.svg" alt="">Excel</li><li><img width="20" height="20" src="../common/img/icon/sheets.svg" alt="">スプレッドシート</li></ul></dd></div>
               </dl>
               <div class="work__btns"><a class="btn" href="../common/pdf/product_plan.pdf" target="_blank" rel="noopener">PDFを見る</a></div>
             </div>

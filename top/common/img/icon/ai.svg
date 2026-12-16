@@ -1,0 +1,20 @@
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82.2 85.04">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #23466b;
+      }
+    </style>
+  </defs>
+  <g id="_レイヤー_2-2" data-name="レイヤー 2">
+    <rect class="cls-2" width="82.2" height="85.04" rx="8.5" ry="8.5"/>
+    <polygon class="cls-1" points="19.84 63.78 29.76 19.84 36.85 19.84 45.35 63.78 41.1 63.78 36.85 51.02 28.21 51.02 25.51 63.78 19.84 63.78"/>
+    <polygon class="cls-2" points="29.76 45.35 36.85 45.35 32.6 25.51 29.76 45.35"/>
+    <circle class="cls-1" cx="56" cy="23.11" r="2.4"/>
+    <rect class="cls-1" x="53.45" y="29.76" width="4.5" height="34.02"/>
+  </g>
+</svg>

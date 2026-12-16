@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<!-- 管理者アクセスの計測除外（?ga=off で除外／?ga=on で解除） -->
+<script>
+  (function () {
+    try {
+      var ga = new URLSearchParams(location.search).get('ga');
+      if (ga === 'off') localStorage.setItem('exclude_ga4', 'true');
+      if (ga === 'on') localStorage.removeItem('exclude_ga4');
+      if (localStorage.getItem('exclude_ga4') === 'true') window['ga-disable-G-2GGNEFVCCE'] = true;
+    } catch (e) {}
+  })();
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GGNEFVCCE"></script>
 <script>

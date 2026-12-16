@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<!-- 管理者アクセスの計測除外（?ga=off で除外／?ga=on で解除） -->
+<script>
+  (function () {
+    try {
+      var ga = new URLSearchParams(location.search).get('ga');
+      if (ga === 'off') localStorage.setItem('exclude_ga4', 'true');
+      if (ga === 'on') localStorage.removeItem('exclude_ga4');
+      if (localStorage.getItem('exclude_ga4') === 'true') window['ga-disable-G-2GGNEFVCCE'] = true;
+    } catch (e) {}
+  })();
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GGNEFVCCE"></script>
 <script>
@@ -60,7 +71,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">01</span><h2 class="cw__catch">時を刻む、身に着ける芸術。</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">šwt（高級時計）</h3></div>
+        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">šwt（高級時計）</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li><li><img width="20" height="20" src="../common/img/icon/ps.svg" alt="">Photoshop</li></ul></div>
         <img width="1600" height="1527" class="cw__main reveal img--narrow" src="../common/img/swt_kv.jpg" alt="šwtのキービジュアルを表示したノートパソコン">
         <img width="1500" height="500" class="cw__banner reveal" src="../common/img/cr_watch.jpg" alt="šwt ポップアップストアのバナー「身に着ける、芸術」">
         <div class="cw__subs">
@@ -80,7 +91,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">02</span><h2 class="cw__catch">香りとの出会いを、視覚から。</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">KAGUWA（香水）</h3></div>
+        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">KAGUWA（香水）</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li><li><img width="20" height="20" src="../common/img/icon/ps.svg" alt="">Photoshop</li></ul></div>
         <img width="1023" height="682" class="cw__main reveal" src="../common/img/kaguwa_kv.jpg" alt="KAGUWAのキービジュアルを表示したノートパソコン">
         <img width="1500" height="500" class="cw__banner reveal" src="../common/img/cr_perfume.jpg" alt="KAGUWA 日本初上陸のバナー">
         <div class="cw__subs">
@@ -100,7 +111,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">03</span><h2 class="cw__catch">家具の魅力を、暮らしの風景へ。</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">Coral（家具）</h3></div>
+        <div class="cw__tags"><span class="pill">Key Visual / Logo</span><h3 class="cw__name">Coral（家具）</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li><li><img width="20" height="20" src="../common/img/icon/ps.svg" alt="">Photoshop</li></ul></div>
         <img width="1600" height="1118" class="cw__main reveal" src="../common/img/coral_kv.jpg" alt="Coralのキービジュアルを表示したノートパソコン">
         <img width="1500" height="500" class="cw__banner reveal" src="../common/img/cr_furniture.jpg" alt="Coral 新作家具のバナー「暮らしに、デザインを。」">
         <div class="cw__subs">
@@ -120,7 +131,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">04</span><h2 class="cw__catch">「行ってみたい」をつくるデザイン</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Flyer / Poster</span><h3 class="cw__name">さくらフェスタ／タンブラー展</h3></div>
+        <div class="cw__tags"><span class="pill">Flyer / Poster</span><h3 class="cw__name">さくらフェスタ／タンブラー展</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li></ul></div>
         <div class="cw__pair">
           <div class="reveal">
             <h3 class="cw__sub">さくらフェスタ</h3>
@@ -147,7 +158,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">05</span><h2 class="cw__catch">店頭で目を引く、飲茶パッケージ</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Logo / Package</span><h3 class="cw__name">蓮飯店（飲茶）</h3></div>
+        <div class="cw__tags"><span class="pill">Logo / Package</span><h3 class="cw__name">蓮飯店（飲茶）</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li></ul></div>
         <img width="906" height="602" class="cw__main reveal img--narrow" src="../common/img/panda_box.jpg" alt="蓮飯店の飲茶パッケージ（大・小）">
         <div class="cw__subs cw__subs--wide">
           <img width="600" height="600" class="contain reveal" src="../common/img/panda_logo.jpg" alt="蓮飯店のロゴ">
@@ -166,7 +177,7 @@
       <div class="wrap">
         <div class="cw__head reveal"><span class="cw__num">06</span><h2 class="cw__catch">贈りたくなる、蜂蜜のギフトBOX</h2></div>
         <div class="cw__rule"></div>
-        <div class="cw__tags"><span class="pill">Logo / Package</span><h3 class="cw__name">蜂蜜のギフトBOX</h3></div>
+        <div class="cw__tags"><span class="pill">Logo / Package</span><h3 class="cw__name">蜂蜜のギフトBOX</h3><ul class="tools" aria-label="使用ツール"><li><img width="20" height="20" src="../common/img/icon/ai.svg" alt="">Illustrator</li><li><img width="20" height="20" src="../common/img/icon/ps.svg" alt="">Photoshop</li></ul></div>
         <img width="1202" height="1400" class="cw__main reveal img--narrow" src="../common/img/honey_box.jpg" alt="店頭に並んだ蜂蜜のギフトボックス">
         <div class="cw__subs cw__subs--wide">
           <img width="1101" height="728" class="reveal op-55" src="../common/img/honey_jar.jpg" alt="蜂蜜の瓶とラベル">
