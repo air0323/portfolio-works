@@ -25,429 +25,232 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- 検索エンジンに載せない設定 -->
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>喜多 Portfolio｜Web Director / Web Planner</title>
-  <meta name="description" content="喜多のポートフォリオ。EC運営の実務での改善実績と、職業訓練で制作したWebサイト。">
-  <link rel="icon" href="common/img/favicon.ico" sizes="64x64">
+  <title>喜多 Portfolio｜Planning / Marketing</title>
+  <meta name="description" content="喜多のポートフォリオ。スクロールすると右端のファスナーが開いて、実績・資料・制作物・プロフィール・写真の章が次々に現れます。">
+  <link rel="icon" href="common/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="common/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="common/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700;800&family=Shippori+Mincho:wght@400;500;600&family=Zen+Maru+Gothic:wght@400;500;700&family=Klee+One:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="common/css/style.css">
 </head>
-<body>
-
-  <header class="site-header site-header--top" id="siteHeader">
-    <div class="wrap site-header__inner">
-      <a class="site-header__logo" href="#top">喜多<span>PORTFOLIO</span></a>
-      <nav class="site-header__nav" aria-label="サイト内">
-        <a href="#business">BUSINESS</a>
-        <a href="#web">WEB</a>
-        <a href="#creative">CREATIVE</a>
-        <a href="#photo">PHOTO</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- 表紙 -->
-  <header class="hero" id="top">
-    <div class="hero__inner">
-      <p class="hero__word" aria-hidden="true">AsIsToBe</p>
-      <h1 class="hero__title">
-        <span class="en">Portfolio</span>
-        <span class="ja">喜多</span>
-        <span class="copy">その先まで届ける</span>
-      </h1>
-      <a class="hero__scroll" href="#asis">SCROLL</a>
-    </div>
-  </header>
+<body class="p-top zc-root">
 
   <main>
-    <!-- As Is：これまで -->
-    <section class="asis" id="asis">
-      <div class="wrap">
-        <h2 class="asis__en reveal">As Is<small>これまで</small></h2>
-        <p class="asis__copy reveal">ECサイトの運営を通じて、売上向上や業務効率化に向けた企画・改善に取り組んできました。<br class="br-pc">さらに職業訓練でデザインとコーディングを学び、企画から制作・運用までを見通せる視点を養いました。</p>
-        <ol class="steps">
-          <li class="reveal"><span class="num">01</span><h3>実務を通じて、課題解決に取り組む</h3><p>ECサイトのリニューアルでは、購入ステップの見直しを中心に、社内の関係部署や制作会社との調整を担当。法人向けサイトの改善、UGCの導入、受注業務の効率化にも取り組みました。</p><p class="ref">→ <a href="#business">01 BUSINESS</a></p></li>
-          <li class="reveal"><span class="num">02</span><h3>企画から制作まで、理解を広げる</h3><p>職業訓練で、企画・デザイン・コーディングを学びました。チーム制作ではページ間の調整や進捗確認、メンバーの技術サポートを担当。自主制作でも2つのWebサイトをコーディングし、公開しています。</p><p class="ref">→ <a href="#web">02 WEB DIRECTION</a></p></li>
-          <li class="reveal to-be"><span class="num">03</span><h3>制作と運用をつなぎ、成果へ</h3><p>EC運営の経験と制作工程への理解を生かし、公開後の成果まで考えられるWebディレクターを目指しています。</p><p class="ref">→ <a href="#tobe">To Be これから</a></p></li>
-        </ol>
-      </div>
-    </section>
+    <div class="zc-track" id="zcTrack">
+      <div class="zc-stage" id="zcStage">
 
-    <!-- Profile -->
-    <section class="profile" id="profile">
-      <div class="wrap profile__grid">
-        <div class="reveal profile__intro">
-          <h2 class="profile__en">Profile</h2>
-          <div class="profile__head">
-            <p class="profile__lead">心が動く<br>その理由を考える</p>
-            <img class="profile__photo" src="common/img/profile.jpg" alt="喜多" width="320" height="320">
-          </div>
-          <p class="profile__poem">美しいものや、思わず誰かに伝えたくなるものに出会うと、なぜ心を惹かれたのか、その理由まで考えてしまいます。誰に、何を、どのように伝えるか。相手の立場や背景を理解し、さまざまな人の想いをつなぎながら、心を動かす体験を形にしたいと考えています。</p>
-        </div>
+        <header class="tc-nav zc-nav">
+          <a class="tc-pill tc-brand" href="#top"><span class="tc-brand__name">KITA</span><span class="tc-brand__sub">Portfolio</span></a>
+          <nav class="tc-pill" aria-label="章">
+            <div class="tc-links"><a class="tc-lk" href="#works">Works</a><a class="tc-lk" href="#documents">Documents</a><a class="tc-lk" href="#creative">Creative</a><a class="tc-lk" href="about.html">About</a><a class="tc-lk" href="#skill">Skill</a><a class="tc-lk" href="photo.html">Photo</a><a class="tc-lk" href="game.html">Game</a></div>
+            <span class="tc-count" aria-hidden="true"><span id="tcNow">01</span> / <span id="tcAll">08</span></span>
+          </nav>
+        </header>
+        <nav class="zc-rail" aria-label="ページ内の章"></nav>
 
-        <div class="reveal profile__career">
-          <h3 class="boxhead">Career<small>職務経歴</small></h3>
-          <ol class="career">
-              <li><span class="career__date"><time datetime="2018-06">2018.06</time>–<time datetime="2025-03">2025.03</time></span><span><span class="bold">照明メーカー　ECサイト運営</span>自社EC運営、コンテンツ企画、購買導線改善、制作ディレクション。Shopify移行のプロジェクトリーダー、法人向けサイト改善、UGC導入、受注業務の改善</span></li>
-              <li><span class="career__date"><time datetime="2025-04">2025.04</time>–<time datetime="2026-05">2026.05</time></span><span><span class="bold">AIの独学</span>Web業務の効率化やAI検索への対応を見据え、生成AIを独学で学習。最新技術の動向や、Webサイトへの活用可能性について理解を深めました。</span></li>
-              <li><span class="career__date"><time datetime="2026-06">2026.06</time>–<time datetime="2026-12">2026.12</time></span><span><span class="bold">職業訓練（株式会社アルデザインカンパニー）</span>Illustrator・Photoshop・HTML/CSS・UI/UXを学び、Webサイト・広告・パッケージを制作。<br>2026年12月修了予定</span></li>
-          </ol>
-        </div>
-
-        <div class="reveal profile__strengths">
-          <h3 class="boxhead">Strengths<small>強み</small></h3>
-          <ul class="strengths">
-            <li><h4>01　考える</h4><p>数字やユーザーの行動、現場の声から課題を捉え、改善の目的と方向性を明確にします。</p><p class="ref">→ <a href="works/ec.html">ECサイトリニューアル</a></p></li>
-            <li><h4>02　整理する</h4><p>複雑な情報や業務フローを整理し、優先順位をつけて実行可能な施策に落とし込みます。</p><p class="ref">→ <a href="works/order.html">受注業務の改善</a></p></li>
-            <li><h4>03　つなぐ</h4><p>関係部署や制作メンバーと認識を合わせ、課題や進捗を共有しながらプロジェクトを進めます。</p><p class="ref">→ <a href="#mirrove">MIRROVE</a></p></li>
-            <li><h4>04　成果につなげる</h4><p>公開後も数値や運用状況を確認し、次の改善につなげることを大切にしています。</p><p class="ref">→ <a href="works/professional.html">法人向けサイト改善</a></p></li>
-          </ul>
-        </div>
-
-        <div class="reveal profile__skill">
-          <h3 class="boxhead">Skill<small>スキル</small></h3>
-          <dl class="skills">
-            <dt>Design</dt><dd>Photoshop／Illustrator／InDesign／Canva</dd>
-            <dt>Coding</dt><dd>HTML／CSS／JavaScript</dd>
-            <dt>EC</dt><dd>Shopify／W2Commerce</dd>
-            <dt>Analytics</dt><dd>GA4／Search Console／ユーザーローカル</dd>
-            <dt>SEO</dt><dd>キーワードプランナー／ラッコキーワード／Googleトレンド</dd>
-            <dt>Ads</dt><dd>Google広告／Meta広告／楽天RPP／Yahoo!アイテムマッチ</dd>
-            <dt>Office</dt><dd>Excel／PowerPoint／Word</dd>
-            <dt>Business</dt><dd>Outlook／Teams／ChatWork／スプレッドシート</dd>
-            <dt>Automation</dt><dd>RPAロボパットDX</dd>
-            <dt>AI</dt><dd>ChatGPT／Gemini／Claude</dd>
-          </dl>
-        </div>
-
-        <div class="profile__fav">
-          <h3 class="boxhead">Favorite<small>好きなこと</small></h3>
-          <ul class="fav">
-            <li><img src="common/img/icon/game.svg" alt="" width="28" height="28"><p class="fav__ttl">ゲーム<small>Game</small></p><p class="fav__txt">スーパーマリオRPG<br>スプラトゥーン3<br>ポケモン<br>バイオハザード<br>Hollow Knight<br>ゲーム実況を見ること</p></li>
-            <li><img src="common/img/icon/anime.svg" alt="" width="28" height="28"><p class="fav__ttl">マンガ・アニメ<small>Manga / Anime</small></p><p class="fav__txt">シャーマンキング<br>スラムダンク<br>鋼の錬金術師<br>マクロスF<br>おそ松さん<br>名探偵プリキュア</p></li>
-            <li><img src="common/img/icon/favorite.svg" alt="" width="28" height="28"><p class="fav__ttl">好きなこと<small>Hobby</small></p><p class="fav__txt">写真撮影<br>カラオケ<br>謎解き<br>子どもと遊ぶこと<br>ドライブ<br><a class="fav__soba" href="#soba">蕎麦巡り<img src="common/img/icon/soba.svg" alt="" width="20" height="20"></a></p></li>
-            <li><img src="common/img/icon/sports.svg" alt="" width="28" height="28"><p class="fav__ttl">スポーツ<small>Sports</small></p><p class="fav__txt">バレーボール<br>バドミントン<br>バスケットボール</p></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 01 BUSINESS -->
-    <section id="business">
-      <div class="wrap chapter reveal">
-        <h2 class="chapter__no"><span class="num">01</span><span>BUSINESS</span></h2>
-        <p class="chapter__vertical" aria-hidden="true">Achievements</p>
-        <div class="chapter__cross">
-          <p class="chapter__copy">成果を届ける</p>
-          <p class="chapter__intro">EC運営で取り組んだ4つの改善事例を紹介します。購買導線の見直し、法人向けサービスの改善、UGCの活用、受注業務の効率化を通じて、売上向上と運用負荷の軽減に取り組みました。</p>
-        </div>
-      </div>
-
-      <div class="wrap biz-grid">
-        <a class="biz-card reveal" href="works/ec.html">
-          <img width="1200" height="673" class="biz-card__img" src="common/img/biz_ec.jpg" alt="" loading="lazy">
-          <div class="biz-card__body">
-            <p><span class="label label--work">実務</span></p>
-            <h3 class="biz-card__title"><span class="num">01</span><span>ECサイトリニューアル</span></h3>
-            <div class="biz-card__stats"><p class="biz-card__result"><small>約＋</small>500<small>万円</small></p><p class="biz-card__result-label">月商の売上向上に寄与／カート離脱率 80%→76%／購入ステップ 8→4<br>2024年11月リニューアル／売上は2025年1月・2月の各月を前年同月と比較</p></div>
-            <p class="biz-card__text">既存カートの購入ステップの多さや高い離脱率を課題と捉え、Shopifyへの移行を推進。社内の関係部署と制作会社を調整し、購入ステップを8から4へ削減するなど、購入手続きの改善に取り組みました。</p>
-            <p class="biz-card__more">READ MORE →</p>
-          </div>
-        </a>
-        <a class="biz-card reveal" href="works/professional.html">
-          <img width="1200" height="673" class="biz-card__img" src="common/img/biz_corp.jpg" alt="" loading="lazy">
-          <div class="biz-card__body">
-            <p><span class="label label--work">実務</span></p>
-            <h3 class="biz-card__title"><span class="num">02</span><span>法人向けサイト改善</span></h3>
-            <div class="biz-card__stats"><p class="biz-card__result"><small>見積件数／約</small>2<small>倍</small></p><p class="biz-card__result-label">成約金額 約1.7倍／2023年度実績・2022年度比</p></div>
-            <p class="biz-card__text">法人顧客からの問い合わせ内容を分析し、導入実績や短納期対応に関する情報を整理。実績写真の充実と見積もりフォームへの導線改善により、顧客が必要な情報を確認しやすいサイトを目指しました。</p>
-            <p class="biz-card__more">READ MORE →</p>
-          </div>
-        </a>
-        <a class="biz-card reveal" href="works/ugc.html">
-          <img width="1200" height="788" class="biz-card__img" src="common/img/biz_ugc.jpg" alt="" loading="lazy">
-          <div class="biz-card__body">
-            <p><span class="label label--work">実務</span></p>
-            <h3 class="biz-card__title"><span class="num">03</span><span>ユーザー生成コンテンツの導入</span></h3>
-            <div class="biz-card__stats"><p class="biz-card__result"><small>約</small>1.2<small>倍</small></p><p class="biz-card__result-label">対象商品の売上／2024年度・2023年度比</p></div>
-            <p class="biz-card__text">照明を実際の住空間に設置した写真を活用し、購入後の使用イメージを伝えるUGC施策を企画。商品ページから使用事例を確認できる導線を整え、購入検討時の判断材料を充実させました。</p>
-            <p class="biz-card__more">READ MORE →</p>
-          </div>
-        </a>
-        <a class="biz-card reveal" href="works/order.html">
-          <img width="1600" height="1056" class="biz-card__img" src="common/img/biz_order.jpg" alt="" loading="lazy">
-          <div class="biz-card__body">
-            <p><span class="label label--work">実務</span></p>
-            <h3 class="biz-card__title"><span class="num">04</span><span>受注業務の改善</span></h3>
-            <div class="biz-card__duo biz-card__stats">
-              <div><p class="biz-card__result-label">01 受注一元管理</p><p class="biz-card__result"><small>約</small>2<small>時間／日 削減</small></p></div>
-              <div><p class="biz-card__result-label">02 発送番号入力の自動化</p><p class="biz-card__result">120<small>分→</small>30<small>分</small></p></div>
+        <!-- 01 表紙 -->
+        <section class="zc-ch tc--light" id="top" aria-label="表紙">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-cover">
+              <h1 class="p-hero__title2 tc-par" data-dp="8"><span class="p-hero__kita">KITA</span><span class="p-hero__p">P</span>ortfolio</h1>
+              <div class="tc-cover__circle p-hero__circle tc-par" data-dp="-12"><a class="p-hero__mask tc-me" href="about.html" aria-label="About：わたしについて"><img src="common/img/hero_kita.jpg" alt="カメラを手に、海辺の柵にもたれて立つ喜多" width="1200" height="1200"></a><span class="tc-me__label" aria-hidden="true">About</span><span class="p-hero__ring" aria-hidden="true"></span></div>
+              <ul class="tc-minis" aria-label="ほかのページへ">
+                  <li class="tc-mini tc-mini--works tc-par" data-dp="-20"><a href="#works"><img src="common/img/biz_ec.jpg" alt="実務での取り組み" width="1200" height="673"><span>Works</span></a></li>
+                  <li class="tc-mini tc-mini--cre tc-par" data-dp="18"><a href="#creative"><img src="common/img/swt_kv.jpg" alt="職業訓練・自主制作" width="1600" height="1527"><span>Creative</span></a></li>
+                  <li class="tc-mini tc-mini--docs tc-par" data-dp="20"><a href="works/documents.html"><img src="common/img/kv_docs.jpg" alt="デスクライトの商品企画資料の表紙" width="1000" height="562"><span>Documents</span></a></li>
+                  <li class="tc-mini tc-mini--pri tc-par" data-dp="-16"><a href="photo.html"><img src="common/img/kv_photo.jpg" alt="夕日に染まる海辺と桟橋" width="1000" height="667"><span>Photo</span></a></li>
+                  <li class="tc-mini tc-mini--soba tc-par" data-dp="14"><a href="photo.html#soba"><img src="common/img/soba_02.jpg" alt="蕎麦巡りで撮影した、せいろの蕎麦" width="1800" height="1350"><span>Soba</span></a></li>
+                </ul>
+              <p class="tc-hint"><span>Scroll</span></p>
             </div>
-            <p class="biz-card__text">自社EC・楽天市場・Yahoo!ショッピングで異なる受注データの項目を整理し、スプレッドシートで一元化。IT管理部門と連携して基幹システムの登録項目との整合性を確保し、RPAによる入力自動化につなげました。</p>
-            <p class="biz-card__more">READ MORE →</p>
-          </div>
-        </a>
-        <a class="biz-card biz-card--wide reveal" href="works/documents.html">
-          <img width="1400" height="934" class="biz-card__img" src="common/img/biz_docs.jpg" alt="" loading="lazy">
-          <div class="biz-card__body">
-            <p><span class="label label--work">実務</span></p>
-            <h3 class="biz-card__title"><span class="num">05</span><span>企画書・資料</span></h3>
-            <div class="biz-docs">
-              <figure><img width="480" height="339" src="common/img/mini_ugc.jpg" alt="" loading="lazy"><figcaption>UGC導入企画書</figcaption></figure>
-              <figure><img width="480" height="339" src="common/img/mini_product.jpg" alt="" loading="lazy"><figcaption>商品づくりを数字で考える</figcaption></figure>
-              <figure><img width="480" height="339" src="common/img/mini_attendance.jpg" alt="" loading="lazy"><figcaption>勤怠表・業務報告書</figcaption></figure>
-              <figure><img width="480" height="339" src="common/img/mini_concept.jpg" alt="" loading="lazy"><figcaption>コンセプト設計シート</figcaption></figure>
             </div>
-            <p class="biz-card__text">これまでに作成した企画書や業務シートなどの資料をまとめています。各資料はPDFで閲覧できます。</p>
-            <p class="biz-card__more">READ MORE →</p>
           </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- 02 WEB -->
-    <section id="web">
-      <div class="wrap chapter reveal">
-        <h2 class="chapter__no"><span class="num">02</span><span>WEB DIRECTION</span></h2>
-        <p class="chapter__vertical" aria-hidden="true">Web site</p>
-        <div class="chapter__cross">
-          <p class="chapter__copy">行動まで届ける</p>
-          <p class="chapter__intro">職業訓練で制作したチーム作品と自主制作サイトを紹介します。企画・情報設計・デザイン・コーディングを通じて、目的に合わせたWebサイト制作に取り組みました。</p>
-        </div>
-      </div>
-
-      <div class="wrap works">
-        <article class="work reveal" id="mirrove">
-          <a class="work__visual work__visual--mirrove" href="https://air0323.github.io/portfolio-works/mirrove/index.html" target="_blank" rel="noopener" aria-label="MIRROVE のサイトを見る"><img width="1130" height="1300" src="common/img/web_mirrove.jpg" alt="MIRROVE のTOPページ（PC・スマートフォン）" class="work__img--mirrove" loading="lazy"></a>
-          <span class="work__num" aria-hidden="true">01</span>
-          <div class="work__body">
-            <p><span class="label label--school">チーム制作／架空ブランド</span></p>
-            <h3 class="work__catch">美と健康を、<br>食と運動の両面から。</h3>
-            <p class="pill">Team Project / Design Comp / Coding / Direction</p>
-            <p class="work__desc">女性向けフィットネススタジオ「MIRROVE」のWebサイトを、5名のチームで5日間かけて制作。TOP・About Usページのコーディングを担当するとともに、共通パーツやデザインルールの調整、各メンバーの進捗確認、実装時の課題解決をサポートしました。</p>
-            <dl class="work__meta">
-              <dt>PURPOSE</dt><dd>初めての人にスタジオの考え方とレッスン内容を知ってもらい、体験予約や入会につなげる</dd>
-              <dt>TARGET</dt><dd>恵比寿周辺で働く20〜50代の女性。仕事や生活に合わせて運動を取り入れたい人</dd>
-              <dt>CODING</dt><dd>TOPページ／About Usページ</dd>
-              <dt>DIRECTION</dt>
-              <dd><ul class="work__list"><li>共通パーツ・デザインルールの統一</li><li>PC・スマートフォン表示の確認と調整</li><li>メンバーの進捗確認と技術的なサポート</li><li>表示不具合の原因調査と修正方針の共有</li></ul></dd>
-            </dl>
-            <div class="work__btns"><a class="btn" href="https://air0323.github.io/portfolio-works/mirrove/index.html" target="_blank" rel="noopener">VIEW SITE</a><a class="btn" href="works/web.html#mirrove">DETAIL</a></div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Statement</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 02 ステートメント -->
+        <section class="zc-ch tc--dark" id="statement" aria-label="ステートメント">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-center">
+              <p class="tc-kicker">Statement</p>
+              <p class="tc-statement">価格や仕様だけでは、<br class="br-sp">決めきれない。<br>そんなお客様の迷いに向き合い、<br><span class="r-hl">選びたくなる理由</span>を<br class="br-sp">つくってきました。</p>
+              <ul class="r-facts tc-facts">
+                <li><span class="r-facts__num">約7<small>年</small></span><span class="r-facts__label">高価格帯照明の<br>EC運営・企画</span></li>
+                <li><span class="r-facts__num">4<small>件</small></span><span class="r-facts__label">売上・業務の<br>改善事例</span></li>
+                <li><span class="r-facts__num">9<small>点</small></span><span class="r-facts__label">Webサイト・KV・<br>パッケージの制作</span></li>
+              </ul>
+            </div>
+            </div>
           </div>
-        </article>
-
-        <article class="work reveal">
-          <a class="work__visual work__visual--sp work__visual--osoroku" href="https://air0323.github.io/portfolio-works/osoroku/index.html" target="_blank" rel="noopener" aria-label="怖録 ファンサイトを見る"><img width="500" height="741" src="common/img/web_osoroku.jpg" alt="怖録 ファンサイトのスマートフォン表示" loading="lazy"></a>
-          <span class="work__num" aria-hidden="true">02</span>
-          <div class="work__body">
-            <p><span class="label label--school">個人制作／制作許可取得済み・非公式ファンサイト</span></p>
-            <h3 class="work__catch">ホラーの世界観から、<br>作品への興味を広げる。</h3>
-            <p class="pill">Design Comp / Coding / Banner</p>
-            <p class="work__desc">ホラーゲーム『怖録』の認知拡大を目的に、権利元企業から制作許可を得て自主制作したファンサイトです。作品の世界観を印象づけるキービジュアルを起点に、PVや作品情報へと興味がつながる構成を設計しました。</p>
-            <dl class="work__meta">
-              <dt>PURPOSE</dt><dd>作品を知ってもらい、PVの視聴やゲームのプレイ、実況配信につなげる</dd>
-              <dt>TARGET</dt><dd>ホラーゲームを「遊ぶ人」「見る人」「届ける人」</dd>
-              <dt>ROLE</dt><dd>企画／KV／PC・SPデザイン／コーディング／Twitch広告</dd>
-            </dl>
-            <div class="work__btns"><a class="btn" href="https://air0323.github.io/portfolio-works/osoroku/index.html" target="_blank" rel="noopener">VIEW SITE</a><a class="btn" href="works/banner.html#osoroku">AD BANNER</a><a class="btn" href="works/web.html#osoroku">DETAIL</a></div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Works</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 03 実務での取り組み -->
+        <section class="zc-ch tc--light" id="works" aria-label="実務での取り組み">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-split">
+              <div class="r-label"><p class="r-label__no">01</p><h2 class="r-label__en">Works</h2><p class="r-label__ja">実務での取り組み</p></div>
+              <ol class="r-rows tc-rows">
+                <li><a class="r-row" href="works/ec.html">
+                  <span class="r-row__img"><img width="1200" height="673" src="common/img/biz_ec.jpg" alt=""></span>
+                  <span class="r-row__main"><span class="r-row__no">01</span><span class="r-row__ttl">ECサイトリニューアル</span><span class="r-row__tag">購買導線の改善／Shopify移行</span></span>
+                  <span class="r-row__num"><small>月商 約＋</small>500<small>万円</small></span>
+                </a></li>
+                <li><a class="r-row" href="works/professional.html">
+                  <span class="r-row__img"><img width="1200" height="673" src="common/img/biz_corp.jpg" alt=""></span>
+                  <span class="r-row__main"><span class="r-row__no">02</span><span class="r-row__ttl">法人向けサイト改善</span><span class="r-row__tag">情報整理／見積導線の改善</span></span>
+                  <span class="r-row__num"><small>見積件数 約</small>2<small>倍</small></span>
+                </a></li>
+                <li><a class="r-row" href="works/ugc.html">
+                  <span class="r-row__img"><img width="1200" height="788" src="common/img/biz_ugc.jpg" alt=""></span>
+                  <span class="r-row__main"><span class="r-row__no">03</span><span class="r-row__ttl">ユーザー生成コンテンツの導入</span><span class="r-row__tag">コンテンツ企画／導線設計</span></span>
+                  <span class="r-row__num"><small>売上 約</small>1.2<small>倍</small></span>
+                </a></li>
+                <li><a class="r-row" href="works/order.html">
+                  <span class="r-row__img"><img width="1600" height="1056" src="common/img/biz_order.jpg" alt=""></span>
+                  <span class="r-row__main"><span class="r-row__no">04</span><span class="r-row__ttl">受注業務の改善</span><span class="r-row__tag">データの一元化／RPAで自動化</span></span>
+                  <span class="r-row__num"><small>約</small>2<small>時間／日 削減</small></span>
+                </a></li>
+              </ol>
+            </div>
+            </div>
           </div>
-        </article>
-
-        <article class="work reveal">
-          <a class="work__visual" href="https://air0323.github.io/portfolio-works/nata-de-encontro/index.html" target="_blank" rel="noopener" aria-label="Nata de Encontro のサイトを見る"><img width="1260" height="774" src="common/img/web_nata.jpg" alt="Nata de Encontro のTOPページ" loading="lazy" class="op-left"></a>
-          <span class="work__num" aria-hidden="true">03</span>
-          <div class="work__body">
-            <p><span class="label label--school">個人制作／架空ブランド</span></p>
-            <h3 class="work__catch">小さな出会いから、<br>また訪れたくなるお店へ。</h3>
-            <p class="pill">Design Comp / Coding / Logo / Banner</p>
-            <p class="work__desc">架空のエッグタルト専門店「Nata de Encontro」のブランドサイトとInstagram広告を制作。コンセプト「小さな出会い、大きなときめき。」を軸に、ブランドの世界観を伝えながら、商品への興味から来店検討へとつながる情報構成を設計しました。</p>
-            <dl class="work__meta">
-              <dt>PURPOSE</dt><dd>新しいブランドを知ってもらい、来店検討につなげる（狙いとして再来店も想定）</dd>
-              <dt>TARGET</dt><dd>SNSや口コミで新しい店を探す、焼き菓子・スイーツ好きの人</dd>
-              <dt>ROLE</dt><dd>企画／ロゴ／デザイン／コーディング／広告バナー</dd>
-            </dl>
-            <div class="work__btns"><a class="btn" href="https://air0323.github.io/portfolio-works/nata-de-encontro/index.html" target="_blank" rel="noopener">VIEW SITE</a><a class="btn" href="works/banner.html#nata">AD BANNER</a><a class="btn" href="works/web.html#nata">DETAIL</a></div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Documents</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 04 企画書・資料 -->
+        <section class="zc-ch tc--dark" id="documents" aria-label="企画書・資料">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-docs">
+              <div class="tc-docs__text">
+                <div class="r-label"><p class="r-label__no">02</p><h2 class="r-label__en">Documents</h2><p class="r-label__ja">企画書・資料</p></div>
+                <p class="tc-lead">ポケットから出てきたのは、これまでに作成した企画書や業務シートです。各資料はPDFで閲覧できます。</p>
+                <a class="tc-btn" href="works/documents.html">資料一覧へ</a>
+              </div>
+              <a class="pocket pocket--big" href="works/documents.html" aria-label="企画書・資料の一覧へ">
+                <span class="pocket__docs"><img width="480" height="339" src="common/img/mini_ugc.jpg" alt=""><img width="480" height="339" src="common/img/mini_concept.jpg" alt=""><img width="480" height="339" src="common/img/mini_product.jpg" alt=""><img width="480" height="339" src="common/img/mini_attendance.jpg" alt=""></span>
+                <span class="pocket__front"><svg viewBox="0 0 280 190" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="pocket__stitch" d="M10 22 H270 M10 32 H270 M10 10 V134 L140 178 L270 134 V10"/><path class="pocket__stitch pocket__stitch--in" d="M20 32 V128 L140 168 L260 128 V32"/><circle class="pocket__rivet" cx="14" cy="14" r="5"/><circle class="pocket__rivet" cx="266" cy="14" r="5"/></svg></span>
+              </a>
+            </div>
+            </div>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 03 CREATIVE -->
-    <section id="creative">
-      <div class="wrap chapter reveal">
-        <h2 class="chapter__no"><span class="num">03</span><span>CREATIVE</span></h2>
-        <p class="chapter__vertical" aria-hidden="true">Key visual</p>
-        <div class="chapter__cross">
-          <p class="chapter__copy">印象を届ける</p>
-          <p class="chapter__intro">キービジュアル、ロゴ、広告・印刷物、パッケージの制作作品を紹介します。ターゲットや使用場面を踏まえ、伝えたい印象や目的に合わせて、配色・書体・モチーフを設計しました。</p>
-        </div>
-      </div>
-      <div class="wrap gallery-group">
-        <h3 class="gallery__head">KV・ロゴ<small>Key Visual / Logo</small></h3>
-        <div class="gallery">
-          <a class="reveal" href="works/creative.html#swt"><figure><img width="1500" height="500" class="is-banner" src="common/img/cr_watch.jpg" alt="šwtのキービジュアル" loading="lazy"><figcaption><span class="cap-ttl">šwt</span>高級時計｜日時計に着想を得て、光と影で時間の概念を表現</figcaption></figure></a>
-          <a class="reveal" href="works/creative.html#kaguwa"><figure><img width="1500" height="500" class="is-banner" src="common/img/cr_perfume.jpg" alt="KAGUWAのキービジュアル" loading="lazy"><figcaption><span class="cap-ttl">KAGUWA</span>香水｜余白と視線誘導を意識した、香水のキービジュアル</figcaption></figure></a>
-          <a class="reveal" href="works/creative.html#coral"><figure><img width="1500" height="500" class="is-banner" src="common/img/cr_furniture.jpg" alt="Coralのキービジュアル" loading="lazy"><figcaption><span class="cap-ttl">Coral</span>家具｜家具単体の魅力と、暮らしの中での使用イメージを表現</figcaption></figure></a>
-        </div>
-        <h3 class="gallery__head">プリントメディア<small>Flyer / Poster / Package</small></h3>
-        <div class="gallery">
-          <a class="reveal" href="works/creative.html#flyer"><figure><img width="1400" height="1050" src="common/img/cr_flyer.jpg" alt="さくらフェスタとタンブラー展のフライヤー" loading="lazy"><figcaption><span class="cap-ttl">さくらフェスタ／タンブラー展</span>フライヤー・ポスター｜表で世界観、裏で体験とアクセス</figcaption></figure></a>
-          <a class="reveal" href="works/creative.html#renhanten"><figure><img width="562" height="440" src="common/img/cr_panda.jpg" alt="蓮飯店の飲茶パッケージ" loading="lazy"><figcaption><span class="cap-ttl">蓮飯店</span>飲茶パッケージ｜赤を基調とした売り場での差別化を意識し、パンダと桃を採用</figcaption></figure></a>
-          <a class="reveal" href="works/creative.html#honey"><figure><img width="562" height="440" src="common/img/cr_honey.jpg" alt="蜂蜜のギフトボックス" loading="lazy"><figcaption><span class="cap-ttl">蜂蜜のギフトBOX</span>ギフトパッケージ｜組み立てた際に模様が面をまたいでつながる構成</figcaption></figure></a>
-        </div>
-      </div>
-      <p class="wrap gallery__more mt-0"><a class="btn" href="works/creative.html">READ MORE</a></p>
-    </section>
-
-    <!-- 04 PHOTOGRAPH -->
-    <section id="photo">
-      <div class="wrap chapter reveal">
-        <h2 class="chapter__no"><span class="num">04</span><span>PHOTOGRAPH</span></h2>
-        <p class="chapter__vertical" aria-hidden="true">Moment</p>
-        <div class="chapter__cross">
-          <p class="chapter__copy">瞬間を切り取る</p>
-          <p class="chapter__intro">光の入り方や構図、空間の見せ方を意識して撮影した写真です。ECの実務で担当した商品・空間の撮影と、個人で撮影した作品を掲載しています。画像をクリックすると拡大して見られます。</p>
-        </div>
-      </div>
-      <div class="wrap photo">
-        <div class="photo__groups" id="photoGrid">
-          <h3 class="gallery__head">BUSINESS<small>実務撮影</small></h3>
-          <p class="photo__desc">照明やインテリア空間を対象に、商品の魅力や空間の雰囲気が伝わる構図を意識して撮影しました。</p>
-          <ul class="photo__grid">
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_01.jpg" aria-label="木の棚に置いた照明が灯る、夜の展示空間を拡大"><img width="2000" height="1335" src="common/img/photo_01.jpg" alt="木の棚に置いた照明が灯る、夜の展示空間" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_02.jpg" aria-label="カウンターに並ぶ料理とワイングラスを拡大"><img width="2000" height="1333" src="common/img/photo_02.jpg" alt="カウンターに並ぶ料理とワイングラス" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_03.jpg" aria-label="円錐形のペンダントライトが照らすダイニングを拡大"><img width="2000" height="1335" src="common/img/photo_03.jpg" alt="円錐形のペンダントライトが照らすダイニング" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_04.jpg" aria-label="森に囲まれたガラス張りの空間とテーブルランプを拡大"><img width="2000" height="1335" src="common/img/photo_04.jpg" alt="森に囲まれたガラス張りの空間とテーブルランプ" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_05.jpg" aria-label="白いペンダントと棚の照明が灯るダイニングを拡大"><img width="2000" height="1335" src="common/img/photo_05.jpg" alt="白いペンダントと棚の照明が灯るダイニング" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_06.jpg" aria-label="球形のペンダントとソファのあるリビングを拡大"><img width="2000" height="1335" src="common/img/photo_06.jpg" alt="球形のペンダントとソファのあるリビング" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_07.jpg" aria-label="木製のライン照明が下がる明るいダイニングを拡大"><img width="2000" height="1335" src="common/img/photo_07.jpg" alt="木製のライン照明が下がる明るいダイニング" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_08.jpg" aria-label="夜のショールームを背にしたガラスの照明を拡大"><img width="2000" height="1333" src="common/img/photo_08.jpg" alt="夜のショールームを背にしたガラスの照明" loading="lazy"></button></li>
-          </ul>
-          <h3 class="gallery__head">PRIVATE<small>個人撮影</small></h3>
-          <p class="photo__desc">日常や旅先で出会った風景を、光や色彩、構図を意識しながら撮影しています。</p>
-          <ul class="photo__grid">
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_09.jpg" aria-label="青く染まった池と立ち枯れの木々を拡大"><img width="2000" height="1335" src="common/img/photo_09.jpg" alt="青く染まった池と立ち枯れの木々" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_10.jpg" aria-label="草の上に座るタヌキを拡大"><img width="2000" height="1335" src="common/img/photo_10.jpg" alt="草の上に座るタヌキ" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_11.jpg" aria-label="青空を背にした満開の桜を拡大"><img width="2000" height="1333" src="common/img/photo_11.jpg" alt="青空を背にした満開の桜" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_12.jpg" aria-label="鏡のような水面に映る空と傘を持つ二人を拡大"><img width="2000" height="1335" src="common/img/photo_12.jpg" alt="鏡のような水面に映る空と傘を持つ二人" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_13.jpg" aria-label="夕日に照らされた海と桟橋を拡大"><img width="2000" height="1333" src="common/img/photo_13.jpg" alt="夕日に照らされた海と桟橋" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_14.jpg" aria-label="屋台のスーパーボールすくいを拡大"><img width="1335" height="2000" src="common/img/photo_14.jpg" alt="屋台のスーパーボールすくい" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_15.jpg" aria-label="テラス席に並ぶ料理とパンを拡大"><img width="2000" height="1335" src="common/img/photo_15.jpg" alt="テラス席に並ぶ料理とパン" loading="lazy"></button></li>
-          <li><button type="button" class="photo__btn" data-src="common/img/photo_16.jpg" aria-label="夕暮れの港に灯るビル群を拡大"><img width="2000" height="1335" src="common/img/photo_16.jpg" alt="夕暮れの港に灯るビル群" loading="lazy"></button></li>
-          </ul>
-          <h3 class="gallery__head" id="soba">SOBA HA NOMIMONO<small>蕎麦巡り</small></h3>
-          <p class="photo__desc">お蕎麦が大好きで、旅先や休日に食べ歩いています。これまでに訪れたお店の中から、おすすめのお店を紹介します。</p>
-          <ul class="photo__grid soba">
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="そばの実の紹介を開く"><img width="1478" height="1108" src="common/img/soba_01.jpg" alt="そばの実のそばの芽と刻み海苔をのせたお蕎麦と天かす" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#01</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>そばの実</p>
-            <h4 class="soba__catch">すべてが主役。私の一番。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>はじめてのそばの芽。<br>ほかのお店であったら、ぜひ食べたい。</span></p><a class="soba__map" href="https://maps.app.goo.gl/SFuTiKj6E1877VMZ8" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">そばの芽が添えられた、これまで食べた中で一番好きなお蕎麦。蕎麦の香り、心地よいのど越し、つゆの甘さと辛さの絶妙なバランス。そして最後にいただく蕎麦湯まで、どこを取っても満足できる一杯でした。食べ終わったあとまで記憶に残る、私にとって特別なお蕎麦です。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="蕎麦切 砥喜和の紹介を開く"><img width="1800" height="1350" src="common/img/soba_02.jpg" alt="蕎麦切 砥喜和の木のせいろに盛った細切りの蕎麦" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#02</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>蕎麦切 砥喜和</p>
-            <h4 class="soba__catch">静かな時間まで味わう、<br>大人の蕎麦。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>商談で訪れた。きっとうまくいくはず！</span></p><a class="soba__map" href="https://maps.app.goo.gl/UC3tsxQrj2SzLkmW6" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">都会の喧騒を忘れさせてくれるような、落ち着いた空間のお蕎麦屋さん。蕎麦は細切りでやや硬め。鰹の風味がしっかり感じられるつゆと合わせると、すっきりとした味わいがより際立ちます。最後は大好きな蕎麦湯までじっくり堪能。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="茶そば寿庵 蔵のまち店の紹介を開く"><img width="1350" height="1800" src="common/img/soba_03.jpg" alt="茶そば寿庵 蔵のまち店の朱塗りの器に重ねた茶そばと薬味" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#03</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>茶そば寿庵 蔵のまち店</p>
-            <h4 class="soba__catch">今日はどの味から？<br>五段重ねの割子そば。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>朝早くから整理券をゲットした甲斐があった。</span></p><a class="soba__map" href="https://maps.app.goo.gl/v1YCY3VhMTCSC2sGA" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">小江戸・川越の街並みによく似合う、落ち着いた雰囲気のお蕎麦屋さん。注文した割子そばは、五段それぞれを異なるトッピングで楽しめる一品です。一杯ごとに味わいが変わるので、最後まで飽きることなく完食。また川越を訪れたら食べたいと思えるお蕎麦でした。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="そば処 田中屋の紹介を開く"><img width="1800" height="1350" src="common/img/soba_04.jpg" alt="そば処 田中屋の3種類の割子そば" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#04</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>そば処 田中屋</p>
-            <h4 class="soba__catch">参拝のあとは、出雲そば。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>隣にあるきれいなスタバが目印。</span></p><a class="soba__map" href="https://maps.app.goo.gl/Hw15LoX3Dx3C32417" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">しっかりとした食感と豊かな香りが楽しめる出雲そば。三種類のお蕎麦を一度に味わえるのもうれしく、食感やのど越しの違いまで楽しみながら、あっという間に完食しました。食後には、やさしい甘さのぜんざいも。出雲大社の参拝と合わせて、ぜひ立ち寄りたいお店です。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="蕎麦と鶏 はんさむ 用賀の紹介を開く"><img width="1800" height="1350" src="common/img/soba_05.jpg" alt="蕎麦と鶏 はんさむ 用賀の鴨つけ汁のせいろそばと鴨ロース" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#05</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>蕎麦と鶏 はんさむ 用賀</p>
-            <h4 class="soba__catch">心をつかむ、<br>柔らかな鴨。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>鴨に塩を振って食べるのが、一番好きな食べ方。</span></p><a class="soba__map" href="https://maps.app.goo.gl/adsoNkdUgB5ra3TXA" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">太めで噛み応えのある麺から、蕎麦そのものの甘みをしっかり感じられました。少し甘めのおつゆとの相性もよく、全体のバランスがとても好み。鴨は驚くほどやわらかく、そのまま食べても、蕎麦と一緒に味わってもおいしい。また足を運びたくなる一軒です。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="川上庵 本店の紹介を開く"><img width="1800" height="1350" src="common/img/soba_06.jpg" alt="川上庵 本店の海老天とせいろそば" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#06</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>川上庵 本店</p>
-            <h4 class="soba__catch">軽井沢の夜、<br>大きな海老天の誘惑。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>夜に食べる天ぷら。背徳感最高。</span></p><a class="soba__map" href="https://maps.app.goo.gl/LLreWFzainnPxhZB7" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">営業終了間際に訪れましたが、店内はまだまだ賑やか。印象的だったのは、存在感たっぷりの大きな海老天と、しっかりとした食感のお蕎麦です。噛むほどに蕎麦の風味が広がり、食べ応えも十分。海老天は思わず「もう一本」と言いたくなるおいしさでした。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="たぬきときつねの紹介を開く"><img width="1800" height="1350" src="common/img/soba_07.jpg" alt="たぬきときつねの丸く整えて盛ったせいろそばとつけ汁" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#07</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>たぬきときつね</p>
-            <h4 class="soba__catch">太めの麺との、<br>つかの間の出会い。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>あの太い麺は、いったいどこに。</span></p><a class="soba__map" href="https://maps.app.goo.gl/bwbabGxS5oAYnRvT9" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">コシが強く太めの麺、きつねとたぬき。店名をそのまま一皿にしたようなお蕎麦です。整った盛り付けも美しく、瑞々しさがありながら、しっかりとした重みを感じるのど越し。ゆっくり味わうつもりだったのに、おいしさに夢中になって、あっという間になくなってしまいました。</p></div>
-          </li>
-          <li class="soba__item">
-            <button type="button" class="soba__btn" aria-haspopup="dialog" aria-label="山元の紹介を開く"><img width="1800" height="1350" src="common/img/soba_08.jpg" alt="山元の十割そばの鴨せいろ" loading="lazy"><span class="soba__more" aria-hidden="true">MORE +</span></button>
-            <p class="soba__no" aria-hidden="true">#08</p>
-            <p class="soba__name"><svg class="soba__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>山元</p>
-            <h4 class="soba__catch">旅で出会った、<br>はじめての十割そば。</h4>
-            <div class="soba__detail" hidden><p class="soba__memo"><span>やっぱり鴨にはネギだよね。ネギガナイト。</span></p><a class="soba__map" href="https://maps.app.goo.gl/YT66Gff3vc8jabXH6" target="_blank" rel="noopener">Googleマップで見る<span class="sr-only">（新しいタブで開きます）</span></a><p class="soba__txt">初めて十割そばを味わいたくて、旅の途中に立ち寄ったお店です。いただいたのは、よく注文する鴨せいろ。細身のお蕎麦は驚くほどするりとのどを通り、十分な量があったはずなのに、気づけばあっという間に完食していました。香ばしいねぎと鴨の組み合わせも抜群です。</p></div>
-          </li>
-          </ul>
-        </div>
-      </div>
-      <div class="photo-modal" id="photoModal" hidden>
-        <button type="button" class="photo-modal__close" aria-label="閉じる">×</button>
-        <button type="button" class="photo-modal__nav photo-modal__nav--prev" aria-label="前の写真">‹</button>
-        <figure class="photo-modal__fig"><img class="photo-modal__img" alt=""><figcaption class="photo-modal__count"></figcaption></figure>
-        <button type="button" class="photo-modal__nav photo-modal__nav--next" aria-label="次の写真">›</button>
-      </div>
-      <div class="soba-modal" id="sobaModal" role="dialog" aria-modal="true" aria-labelledby="sobaModalName" hidden>
-        <div class="soba-modal__panel">
-          <div class="soba-modal__photo"><img class="soba-modal__img" alt=""></div>
-          <div class="soba-modal__body">
-            <p class="soba-modal__no"></p>
-            <p class="soba-modal__name" id="sobaModalName"></p>
-            <p class="soba-modal__catch"></p>
-            <div class="soba-modal__detail"></div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Creative</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 05 制作物 -->
+        <section class="zc-ch tc--light" id="creative" aria-label="制作物">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-split">
+              <div class="r-label"><p class="r-label__no">03</p><h2 class="r-label__en">Creative</h2><p class="r-label__ja">職業訓練・自主制作</p><p class="r-note">※ 怖録以外は、架空のブランド・イベントを想定した制作です。</p><a class="tc-btn tc-btn--game" href="game.html">ミニゲームで遊ぶ</a></div>
+              <ul class="tc-tiles">
+                <li><a href="works/web.html#mirrove"><img width="1130" height="1300" src="common/img/web_mirrove.jpg" alt="" style="object-position: top"><span><b>MIRROVE</b>Webサイト</span></a></li>
+                <li><a href="works/web.html#osoroku"><img width="500" height="741" src="common/img/web_osoroku.jpg" alt="" style="object-position: top"><span><b>怖録</b>Webサイト・広告</span></a></li>
+                <li><a href="works/web.html#nata"><img width="1260" height="774" src="common/img/web_nata.jpg" alt=""><span><b>Nata de Encontro</b>Webサイト・広告</span></a></li>
+                <li><a href="works/creative.html#swt"><img width="1600" height="1527" src="common/img/swt_kv.jpg" alt=""><span><b>šwt</b>KV・ロゴ</span></a></li>
+                <li><a href="works/creative.html#kaguwa"><img width="1023" height="682" src="common/img/kaguwa_kv.jpg" alt=""><span><b>KAGUWA</b>KV・ロゴ</span></a></li>
+                <li><a href="works/creative.html#coral"><img width="1600" height="1118" src="common/img/coral_kv.jpg" alt=""><span><b>Coral</b>KV・ロゴ</span></a></li>
+                <li><a href="works/creative.html#flyer"><img width="1400" height="1050" src="common/img/cr_flyer.jpg" alt=""><span><b>さくらフェスタ</b>フライヤー</span></a></li>
+                <li><a href="works/creative.html#renhanten"><img width="906" height="602" src="common/img/panda_box.jpg" alt=""><span><b>蓮飯店</b>パッケージ</span></a></li>
+                <li><a href="works/creative.html#honey"><img width="562" height="440" src="common/img/cr_honey.jpg" alt=""><span><b>蜂蜜のギフトBOX</b>パッケージ</span></a></li>
+              </ul>
+            </div>
+            </div>
           </div>
-          <button type="button" class="soba-modal__close" aria-label="閉じる">×</button>
-        </div>
-        <button type="button" class="soba-modal__nav soba-modal__nav--prev" aria-label="前のお店">‹</button>
-        <button type="button" class="soba-modal__nav soba-modal__nav--next" aria-label="次のお店">›</button>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — About</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 06 わたしについて -->
+        <section class="zc-ch tc--dark" id="about" aria-label="わたしについて">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-about">
+              <img class="r-about__photo" src="common/img/profile.jpg" alt="喜多" width="320" height="320">
+              <div>
+                <div class="r-label"><p class="r-label__no">04</p><h2 class="r-label__en">About</h2><p class="r-label__ja">わたしについて</p></div>
+                <p class="tc-lead">照明メーカーで約7年、自社ECの運営・企画を担当してきました。数字と現場の声からお客様の迷いを見つけ、情報の見せ方や買い方を見直すことで、選びたくなる理由をつくってきました。2026年6月からは職業訓練でデザイン・制作を学んでいます。</p>
+                <ol class="r-steps">
+                  <li><b>迷いを見つける</b>数字と現場の声から</li>
+                  <li><b>選ぶ理由を設計する</b>情報の整理と見せ方</li>
+                  <li><b>形にして、確かめる</b>制作と公開後の検証</li>
+                </ol>
+                <a class="tc-btn" href="about.html">プロフィール・経歴を見る</a>
+              </div>
+            </div>
+            </div>
+          </div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Skill</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 07 できること -->
+        <section class="zc-ch tc--light" id="skill" aria-label="できること">
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-wrap tc-split">
+              <div class="r-label"><p class="r-label__no">05</p><h2 class="r-label__en">Skill</h2><p class="r-label__ja">できること</p></div>
+              <dl class="r-skill">
+                <div><dt>分析・企画</dt><dd>GA4や問い合わせ内容から課題を見つけ、施策の優先順位を決めて企画書にまとめます。</dd><dd class="r-skill__tools">GA4・Search Console・Excel・スプレッドシート・PowerPoint</dd></div>
+                <div><dt>デザイン・撮影</dt><dd>ターゲットと伝えたい印象から、キービジュアル・バナー・パッケージをつくります。商品撮影も担当してきました。</dd><dd class="r-skill__tools">Illustrator・Photoshop・InDesign・Canva</dd></div>
+                <div><dt>Web・EC運営</dt><dd>HTML・CSSでのコーディングと、ShopifyでのEC運営・改善。広告運用やRPAによる業務の自動化にも取り組みました。</dd><dd class="r-skill__tools">HTML・CSS・JavaScript・Shopify・Google広告・Meta広告・RPA</dd></div>
+              </dl>
+            </div>
+            </div>
+          </div>
+          <div class="zc-tape" aria-hidden="true"><span class="zc-next">Next — Photo</span></div>
+          <svg class="zc-zip" aria-hidden="true" focusable="false"></svg>
+        </section>
+        <!-- 08 写真 -->
+        <section class="zc-ch tc--dark" id="photo" aria-label="写真" data-last>
+          <div class="zc-panel">
+            <div class="zc-body">
+            <div class="tc-photo">
+              <div class="tc-wrap tc-photo__head">
+                <div class="r-label"><p class="r-label__no">06</p><h2 class="r-label__en">Photo</h2><p class="r-label__ja">写真</p></div>
+                <div>
+                  <p class="tc-lead">実務で撮影した照明・空間の写真と、個人で撮影した風景、蕎麦巡りの記録です。</p>
+                  <a class="tc-btn" href="photo.html">写真をすべて見る</a>
+                </div>
+              </div>
+              <ul class="r-strip tc-strip" aria-label="写真の一部">
+                <li><img width="2000" height="1335" src="common/img/photo_01.jpg" alt="木の棚に置いた照明が灯る、夜の展示空間"></li>
+                <li><img width="2000" height="1333" src="common/img/photo_02.jpg" alt="カウンターに並ぶ料理とワイングラス"></li>
+                <li><img width="2000" height="1335" src="common/img/photo_09.jpg" alt="青く染まった池と立ち枯れの木々"></li>
+                <li><img width="2000" height="1335" src="common/img/photo_05.jpg" alt="白いペンダントと棚の照明が灯るダイニング"></li>
+                <li><img width="2000" height="1333" src="common/img/photo_11.jpg" alt="青空を背にした満開の桜"></li>
+                <li><img width="1800" height="1350" src="common/img/soba_02.jpg" alt="木のせいろに盛った細切りの蕎麦"></li>
+              </ul>
+            </div>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
-
-    <!-- To Be：これから -->
-    <section class="tobe" id="tobe">
-      <div class="wrap">
-        <h2 class="tobe__en reveal">To Be<small>これから</small></h2>
-        <p class="tobe__copy reveal">企画から制作、公開後の改善まで。<br>これまで培ってきたEC運営の経験と、デザイン・コーディングの知識を生かし、ユーザー体験と事業成果の双方を考えられるWebディレクターを目指します。</p>
-        <ul class="tobe__list">
-          <li class="reveal"><span class="num">01</span><h3>数字と現場の声から、課題を捉える</h3><p>売上やアクセスの数字と、問い合わせや現場の声の両方から、取り組むべき課題を決めます。</p><p class="ref">→ <a href="works/ec.html">ECサイトリニューアル</a>／<a href="works/professional.html">法人向けサイト改善</a></p></li>
-          <li class="reveal"><span class="num">02</span><h3>制作への理解を生かし、人と仕事をつなぐ</h3><p>デザインとコーディングの経験を生かして制作側の業務を理解し、関係者と認識を合わせながら進行します。</p><p class="ref">→ <a href="#mirrove">MIRROVE</a></p></li>
-          <li class="reveal"><span class="num">03</span><h3>公開後も検証を重ね、改善につなげる</h3><p>リリースで終わらせず、数字を確かめて次の改善につなげ、運用の負担も軽くします。</p><p class="ref">→ <a href="works/ugc.html">UGC導入</a>／<a href="works/order.html">受注業務の改善</a></p></li>
-        </ul>
-      </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer__inner">
-        <a class="footer__word" href="#top" aria-label="ページの先頭（トップ）へ戻る">AsIs<span class="footer__gap" aria-hidden="true"></span>ToBe</a>
-        <p class="footer__name">その先まで届ける</p>
+  <footer class="r-footer">
+    <div class="wrap r-footer__grid">
+      <div>
+        <p class="r-footer__copy">選びたくなる理由を、<br>つくる。</p>
+        <p class="r-footer__note">最後までご覧いただき、ありがとうございました。<br>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
       </div>
-      <div class="footer__legal">
-        <p>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
-        <p>掲載内容の無断転用はご遠慮ください。</p>
-        <p class="footer__copy"><small>&copy;&ensp;<span class="js-year">2026</span>&ensp;Kita Portfolio All rights reserved.</small></p>
-      </div>
+      <nav class="r-footer__nav" aria-label="フッター">
+        <a href="#works">Works</a><a href="#documents">Documents</a><a href="#creative">Creative</a><a href="about.html">About</a><a href="#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
+      </nav>
+      <a class="r-footer__top js-pagetop" href="#" aria-label="このページの先頭へ戻る">↑</a>
+    </div>
+    <div class="wrap r-footer__bottom">
+      <p>掲載内容の無断転用はご遠慮ください。</p>
+      <p><small>&copy;&ensp;<span class="js-year">2026</span>&ensp;Kita Portfolio All rights reserved.</small></p>
     </div>
   </footer>
 
   <script src="common/js/main.js"></script>
+  <script src="common/js/zipper.js"></script>
 </body>
 </html>

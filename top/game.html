@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- 管理者アクセスの計測除外（?ga=off で除外／?ga=on で解除） -->
+<script>
+  (function () {
+    try {
+      var ga = new URLSearchParams(location.search).get('ga');
+      if (ga === 'off') localStorage.setItem('exclude_ga4', 'true');
+      if (ga === 'on') localStorage.removeItem('exclude_ga4');
+      if (localStorage.getItem('exclude_ga4') === 'true') window['ga-disable-G-2GGNEFVCCE'] = true;
+    } catch (e) {}
+  })();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2GGNEFVCCE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2GGNEFVCCE');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 検索エンジンに載せない設定 -->
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>ぬいちゃんのお洋服アトリエ｜喜多 Portfolio</title>
+  <link rel="icon" href="common/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="common/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="common/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Klee+One:wght@600&family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common/css/style.css">
+  <link rel="stylesheet" href="common/css/game.css">
+</head>
+<body class="p-sub-page">
+
+  <header class="p-header" id="siteHeader">
+    <div class="wrap p-header__inner">
+      <a class="p-header__logo" href="index.html"><span class="p-header__name">KITA</span><span class="p-header__sub">Portfolio</span></a>
+      <nav class="p-header__nav" aria-label="サイト内">
+        <a href="index.html#works">Works</a>
+        <a href="index.html#documents">Documents</a>
+        <a href="index.html#creative">Creative</a>
+        <a href="about.html">About</a>
+        <a href="index.html#skill">Skill</a>
+        <a href="photo.html">Photo</a>
+        <a href="game.html" aria-current="page">Game</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="q-page g-page">
+      <div class="wrap">
+        <h1 class="r-pagehead"><span class="r-pagehead__en">Game</span><span class="r-pagehead__ja">ミニゲーム</span></h1>
+        <p class="q-page__lead">ぬいぐるみの服をミシンで縫うゲームを、自主制作でつくりました。<br>パソコンは ← → とスペース、スマホは画面のボタンで遊べます。</p>
+        <div class="n-app">
+<main id="n-home">
+ <div class="stage"><canvas id="n-room" role="img" aria-label="今の服を着たぬいちゃん"></canvas><h1>ぬいちゃんのお洋服アトリエ</h1></div>
+ <div class="in">
+  <div class="cta"><button class="go" id="n-new">お洋服をつくる</button></div>
+  <section><div class="hd"><h3>クローゼット <span id="n-cn"></span></h3><button id="n-del">かたづける</button></div><div id="n-clo"></div><p class="emp" id="n-emp">まだ1着もありません。生地をえらんで、はじめの1着をつくろう。</p></section>
+  <section><div class="hd"><h3>ぬいちゃんをえらぶ</h3></div><div class="opts" id="n-kind"></div><div class="opts sw" id="n-fur" style="margin-top:12px"></div></section>
+ </div>
+</main>
+<main id="n-make" hidden>
+ <div id="n-pv"><canvas></canvas><button id="n-bk">もどる</button><div class="tag"><b id="n-pn"></b><span id="n-pf"></span></div></div>
+ <div class="in">
+  <section><div class="hd"><h3>どんな服？</h3></div><div id="n-typ"></div></section>
+  <section><div class="hd"><h3>生地</h3><span>★が多いほど縫いにくく、得点が高い</span></div><div id="n-fab"></div></section>
+  <section><div class="hd"><h3>生地の色</h3></div><div class="opts sw" id="n-col"></div></section>
+  <section><div class="hd"><h3>糸の色</h3></div><div class="opts sw" id="n-thr"></div></section>
+  <section><div class="hd"><h3>飾り</h3></div><div class="opts" id="n-dec"></div></section>
+  <div class="bar"><button class="go" id="n-start">縫いはじめる</button></div>
+ </div>
+</main>
+<div id="n-play" class="denim" hidden>
+ <div id="n-top"><div><small id="n-nm"></small><div class="num" id="n-sc">0</div></div><div class="spd"><small>スピード得点</small><div class="num" id="n-mul">×1.0</div></div><div class="rt"><button id="n-snd">音</button><button id="n-quit">やめる</button></div></div>
+ <div id="n-stage"><canvas id="n-cv"></canvas><div id="n-bar"><i><u></u></i><i><u></u></i><i><u></u></i></div><div id="n-msg"></div><div id="n-hint"></div></div>
+ <div id="n-ctl"><div id="n-str"><button id="n-nl" aria-label="少しだけ左へ">◀ ちょい</button><button id="n-nr" aria-label="少しだけ右へ">ちょい ▶</button><div id="n-pad" role="group" aria-label="布の向き"><i>向き</i></div></div><button id="n-ped" aria-label="ペダル"><span>ペダル</span></button></div>
+</div>
+<div id="n-res" hidden><div id="n-card"><h2 id="n-rt"></h2><div id="n-rk" class="num"></div><div class="num" id="n-rs"></div><p id="n-rp"></p><div class="row"><button class="go" id="n-rn"></button><button id="n-ra">ほどいて縫いなおす</button></div></div></div>
+<div id="n-fin" hidden><div id="n-fv"><canvas id="n-fc"></canvas></div><div id="n-fi"><h2 id="n-fn"></h2><p><b class="num" id="n-fr"></b><span class="num" id="n-fs"></span></p><div class="row"><button class="go" id="n-fh">お部屋にもどる</button><button id="n-fa">もう1着つくる</button></div></div></div>
+</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="r-footer">
+    <div class="wrap r-footer__grid">
+      <div>
+        <p class="r-footer__copy">選びたくなる理由を、<br>つくる。</p>
+        <p class="r-footer__note">最後までご覧いただき、ありがとうございました。<br>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
+      </div>
+      <nav class="r-footer__nav" aria-label="フッター">
+        <a href="index.html#works">Works</a><a href="index.html#documents">Documents</a><a href="index.html#creative">Creative</a><a href="about.html">About</a><a href="index.html#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
+      </nav>
+      <a class="r-footer__top js-pagetop" href="#" aria-label="このページの先頭へ戻る">↑</a>
+    </div>
+    <div class="wrap r-footer__bottom">
+      <p>掲載内容の無断転用はご遠慮ください。</p>
+      <p><small>&copy;&ensp;<span class="js-year">2026</span>&ensp;Kita Portfolio All rights reserved.</small></p>
+    </div>
+  </footer>
+
+  <script src="common/js/main.js"></script>
+  <script src="common/js/game.js"></script>
+</body>
+</html>
+

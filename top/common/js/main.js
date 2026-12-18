@@ -81,7 +81,7 @@ function placeModalNav(modal, target, prev, next) {
 
 // ページ内リンク（#付き）で開いたとき、フォントや画像の読み込みで位置がずれないよう合わせ続ける
 (function () {
-  if (!location.hash) return;
+  if (!location.hash || document.getElementById('tcTrack')) return; // 破れるTOPは tear.js で処理
   const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (!target) return;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -267,7 +267,7 @@ function placeModalNav(modal, target, prev, next) {
 
 // トップ → 下層ページ → ブラウザの「戻る」で、元のセクションの同じ位置に戻す
 (function () {
-  if (!document.getElementById('business')) return; // トップページのみ
+  if (!document.getElementById('works') || document.getElementById('tcTrack')) return; // 旧トップのみ（破れるTOPはスクロール位置をブラウザに任せる）
   const KEY = 'pf-return';
   document.addEventListener('click', function (e) {
     const a = e.target.closest('a[href^="works/"]');
@@ -336,3 +336,13 @@ function placeModalNav(modal, target, prev, next) {
 
 // フッターの年を今年に自動で更新
 document.querySelectorAll('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+// フッターの「↑」：今いるページの先頭へ戻る
+document.querySelectorAll('.js-pagetop').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {}
+  });
+});

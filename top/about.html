@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- 管理者アクセスの計測除外（?ga=off で除外／?ga=on で解除） -->
+<script>
+  (function () {
+    try {
+      var ga = new URLSearchParams(location.search).get('ga');
+      if (ga === 'off') localStorage.setItem('exclude_ga4', 'true');
+      if (ga === 'on') localStorage.removeItem('exclude_ga4');
+      if (localStorage.getItem('exclude_ga4') === 'true') window['ga-disable-G-2GGNEFVCCE'] = true;
+    } catch (e) {}
+  })();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2GGNEFVCCE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2GGNEFVCCE');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 検索エンジンに載せない設定 -->
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>わたしについて｜喜多 Portfolio</title>
+  <link rel="icon" href="common/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="common/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="common/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common/css/style.css">
+</head>
+<body class="p-sub-page">
+
+  <header class="p-header" id="siteHeader">
+    <div class="wrap p-header__inner">
+      <a class="p-header__logo" href="index.html"><span class="p-header__name">KITA</span><span class="p-header__sub">Portfolio</span></a>
+      <nav class="p-header__nav" aria-label="サイト内">
+        <a href="index.html#works">Works</a>
+        <a href="index.html#documents">Documents</a>
+        <a href="index.html#creative">Creative</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="index.html#skill">Skill</a>
+        <a href="photo.html">Photo</a>
+        <a href="game.html">Game</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="q-page">
+      <div class="wrap">
+        <h1 class="r-pagehead"><span class="r-pagehead__en">About</span><span class="r-pagehead__ja">わたしについて</span></h1>
+        <p class="r-statement__text r-statement__text--page">価格や仕様だけでは、決めきれない。<br>そんなお客様の迷いに向き合い、<br><span class="r-hl">選びたくなる理由</span>をつくってきました。</p>
+        <div class="p-about">
+          <div class="p-card p-about__intro reveal">
+            <img class="p-about__photo" src="common/img/profile.jpg" alt="喜多" width="320" height="320">
+            <div>
+              <p class="p-about__name">喜多<small>Kita</small></p>
+              <p class="p-about__lead">心が動く、その理由を考える。</p>
+              <p class="p-about__text">美しいものや、思わず誰かに伝えたくなるものに出会うと、なぜ心を惹かれたのか、その理由まで考えてしまいます。誰に、何を、どのように伝えるか。相手の立場や背景を理解し、さまざまな人の想いをつなぎながら、心を動かす体験を形にしたいと考えています。</p>
+            </div>
+          </div>
+
+          <div class="p-card p-about__career reveal">
+            <h3 class="p-card__title">Career<small>経歴</small></h3>
+            <ol class="p-timeline">
+              <li><p class="p-timeline__date"><time datetime="2018-06">2018.06</time> – <time datetime="2025-03">2025.03</time></p><p class="p-timeline__ttl">照明メーカー　ECサイト運営・企画</p><p>自社EC運営、コンテンツ企画、購買導線の改善。Shopify移行のプロジェクトリーダー、法人向けサイトの改善、UGCの導入、受注業務の改善。</p></li>
+              <li><p class="p-timeline__date"><time datetime="2025-04">2025.04</time> – <time datetime="2026-05">2026.05</time></p><p class="p-timeline__ttl">AIの独学</p><p>Web業務の効率化やAI検索への対応を見据え、生成AIを独学で学習。最新技術の動向や、Webサイトへの活用可能性について理解を深めました。</p></li>
+              <li><p class="p-timeline__date"><time datetime="2026-06">2026.06</time> – <time datetime="2026-12">2026.12</time></p><p class="p-timeline__ttl">職業訓練（株式会社アルデザインカンパニー）</p><p>Illustrator・Photoshop・HTML/CSS・UI/UXを学び、Webサイト・広告・パッケージを制作。2026年12月修了予定。</p></li>
+            </ol>
+          </div>
+
+          <div class="p-card p-about__skill reveal">
+            <h3 class="p-card__title">Skill<small>スキル・ツール</small></h3>
+            <dl class="p-skills">
+              <div><dt>分析</dt><dd>GA4</dd><dd>Search Console</dd><dd>ユーザーローカル</dd><dd>Excel</dd><dd>スプレッドシート</dd></div>
+              <div><dt>広告・集客</dt><dd>Google広告</dd><dd>Meta広告</dd><dd>楽天RPP</dd><dd>Yahoo!アイテムマッチ</dd><dd>キーワードプランナー</dd><dd>ラッコキーワード</dd><dd>Googleトレンド</dd></div>
+              <div><dt>デザイン</dt><dd>Photoshop</dd><dd>Illustrator</dd><dd>InDesign</dd><dd>Canva</dd><dd>PowerPoint</dd></div>
+              <div><dt>Web・EC</dt><dd>HTML</dd><dd>CSS</dd><dd>JavaScript</dd><dd>Shopify</dd><dd>W2Commerce</dd></div>
+              <div><dt>業務改善・AI</dt><dd>RPAロボパットDX</dd><dd>ChatGPT</dd><dd>Gemini</dd><dd>Claude</dd></div>
+            </dl>
+          </div>
+
+          <div class="p-card p-about__fav reveal">
+            <h3 class="p-card__title">Favorite<small>好きなこと</small></h3>
+            <ul class="p-fav">
+              <li><img src="common/img/icon/favorite.svg" alt="" width="24" height="24"><span>写真撮影</span></li>
+              <li><img src="common/img/icon/soba.svg" alt="" width="24" height="24"><a href="photo.html#soba">蕎麦巡り</a></li>
+              <li><img src="common/img/icon/game.svg" alt="" width="24" height="24"><span>ゲーム</span></li>
+              <li><img src="common/img/icon/anime.svg" alt="" width="24" height="24"><span>マンガ・アニメ</span></li>
+              <li><img src="common/img/icon/sports.svg" alt="" width="24" height="24"><span>バレーボール</span></li>
+              <li><img src="common/img/icon/favorite.svg" alt="" width="24" height="24"><span>謎解き</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 進め方 -->
+        <div class="p-approach">
+          <h3 class="p-approach__title reveal">企画の進め方<small>How I work</small></h3>
+          <ol class="p-steps">
+            <li class="p-card reveal"><span class="p-steps__no">01</span><h4>迷いを見つける</h4><p>売上やアクセスの数字と、問い合わせや現場の声の両方から、お客様がどこで迷い、離れているのかを捉えます。</p><p class="p-ref"><a href="works/ec.html">ECサイトリニューアル</a><a href="works/professional.html">法人向けサイト改善</a></p></li>
+            <li class="p-card reveal"><span class="p-steps__no">02</span><h4>選ぶ理由を設計する</h4><p>何を、どの順番で、どう見せれば納得して選べるのか。情報の整理と使用イメージの見せ方から、選ぶ理由を組み立てます。</p><p class="p-ref"><a href="works/ugc.html">UGCの導入</a><a href="works/documents.html">企画書・資料</a></p></li>
+            <li class="p-card reveal"><span class="p-steps__no">03</span><h4>形にして、確かめる</h4><p>デザインや制作への理解を生かして形にし、公開後も数字を確かめて、次の改善や運用の負担軽減につなげます。</p><p class="p-ref"><a href="works/order.html">受注業務の改善</a><a href="index.html#creative">制作</a></p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <!-- これから -->
+    <section class="p-future" id="future">
+      <div class="wrap">
+        <p class="p-sec__no p-sec__no--light reveal">Next</p>
+        <h2 class="p-future__title reveal">これから</h2>
+        <p class="p-future__text reveal">EC運営で培った顧客理解と数値分析に、職業訓練で身につけたデザイン・制作の力を加えて。<br class="br-pc">商品やサービスが「選ばれる理由」を、企画から届け方まで一貫して考えていきたいと思っています。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="r-footer">
+    <div class="wrap r-footer__grid">
+      <div>
+        <p class="r-footer__copy">選びたくなる理由を、<br>つくる。</p>
+        <p class="r-footer__note">最後までご覧いただき、ありがとうございました。<br>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
+      </div>
+      <nav class="r-footer__nav" aria-label="フッター">
+        <a href="index.html#works">Works</a><a href="index.html#documents">Documents</a><a href="index.html#creative">Creative</a><a href="about.html">About</a><a href="index.html#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
+      </nav>
+      <a class="r-footer__top js-pagetop" href="#" aria-label="このページの先頭へ戻る">↑</a>
+    </div>
+    <div class="wrap r-footer__bottom">
+      <p>掲載内容の無断転用はご遠慮ください。</p>
+      <p><small>&copy;&ensp;<span class="js-year">2026</span>&ensp;Kita Portfolio All rights reserved.</small></p>
+    </div>
+  </footer>
+
+  <script src="common/js/main.js"></script>
+</body>
+</html>
+
