@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Memor Studio（メモアスタジオ）｜目黒の子どもと家族のフォトスタジオ</title>
+<meta name="description" content="Memor Studio（メモアスタジオ）は、0〜6歳のお子さまとご家族のためのフォトスタジオ。誕生日や家族写真を自然な表情で残し、撮った後も暮らしの中で楽しめる形でお届けします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@800&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@500;700&family=Zen+Maru+Gothic:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.ico" sizes="48x48">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+</head>
+<body>
+<!-- レイアウトと動きの着想：Scrawl template by 8B (MIT License) https://8b.com/templates/scrawl/ -->
+<!-- ========== 仮の写真（イラスト）。実際の写真が用意できたら <svg><use …></svg> を <img> に差し替えます ========== -->
+<!-- 人物は「目の高さ＝原点」。首→肩→ひじ→手の順に関節の位置をそろえ、光は左上から当てています -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B5CAD"/><stop offset="1" stop-color="#083D73"/></linearGradient>
+    <clipPath id="c-body"><path d="M-15 45C-28 51-44 52-51 64-54 90-48 120-46 190H46C48 120 54 90 51 64 44 52 28 51 15 45Q0 58-15 45Z"/></clipPath>
+    <!-- 表情 -->
+    <g id="cheek" fill="#f0977c" opacity=".5"><ellipse cx="-24" cy="13" rx="7" ry="4.5"/><ellipse cx="24" cy="13" rx="7" ry="4.5"/></g>
+    <g id="joy"><use href="#cheek"/><g fill="none" stroke="#231815" stroke-width="2.8" stroke-linecap="round"><path d="M-21 2q6-7 12 0M9 2q6-7 12 0"/></g><path d="M-2.5 10q2.5 2 5 0" fill="none" stroke="#d98f68" stroke-width="2.2" stroke-linecap="round"/><path d="M-11 16.5Q0 20 11 16.5 9.5 29 0 29T-11 16.5Z" fill="#93301f"/><path d="M-6.5 26Q0 21 6.5 26 4 29 0 29T-6.5 26Z" fill="#ee8672"/></g>
+    <g id="calm"><use href="#cheek"/><g fill="#231815"><ellipse cx="-15" cy="1" rx="3.2" ry="3.9"/><ellipse cx="15" cy="1" rx="3.2" ry="3.9"/></g><g fill="#fff"><circle cx="-14" cy="-.5" r="1.1"/><circle cx="16" cy="-.5" r="1.1"/></g><path d="M-2.5 10q2.5 2 5 0" fill="none" stroke="#d98f68" stroke-width="2.2" stroke-linecap="round"/><path d="M-6 20q6 4 12 0" fill="none" stroke="#93301f" stroke-width="2.6" stroke-linecap="round"/></g>
+    <g id="look"><use href="#cheek"/><g fill="#231815"><ellipse cx="-11.5" cy="2" rx="3.2" ry="3.9"/><ellipse cx="18" cy="2" rx="3.2" ry="3.9"/></g><g fill="none" stroke="#3a2720" stroke-width="2.2" stroke-linecap="round"><path d="M-18-9q6-4 11-2M12-11q6-2 11 2"/></g><path d="M.5 10q2.5 2 5 0" fill="none" stroke="#d98f68" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="3" cy="21" rx="4" ry="4.5" fill="#93301f"/></g>
+    <!-- 顔（子ども・大人）と首 -->
+    <g id="neck"><path d="M-11 24H11V46Q0 58-11 46Z" fill="#f6ccab"/><path d="M-11 30Q0 42 11 30V40Q0 48-11 40Z" fill="#e3a680"/></g>
+    <g id="face"><g fill="#efbb95"><ellipse cx="-38" cy="5" rx="6.5" ry="9"/><ellipse cx="38" cy="5" rx="6.5" ry="9"/></g><path d="M-38-8C-38-34-22-46 0-46S38-34 38-8C38 16 20 37 0 37S-38 16-38-8Z" fill="#f9d5b8"/></g>
+    <g id="face-a"><g fill="#efbb95"><ellipse cx="-34" cy="5" rx="5.5" ry="9"/><ellipse cx="34" cy="5" rx="5.5" ry="9"/></g><path d="M-34-10C-34-34-20-44 0-44S34-34 34-10C35 18 21 43 0 43S-35 18-34-10Z" fill="#f6ccab"/></g>
+    <!-- 髪 -->
+    <path id="h-boy" d="M-41 1C-48-34-30-55 0-55S48-34 41 1C39-5 37-12 33-19 23-18 13-22 6-29-3-21-18-16-32-19-36-13-39-6-41 1Z" fill="#3a2720"/>
+    <path id="h-girl" d="M-41 2C-47-34-30-55 0-55S47-34 41 2C40-11 33-23 13-34 2-20-18-12-36-12-39-8-40-3-41 2Z" fill="#5d3b2d"/>
+    <g id="tails"><g fill="#4d2f23"><path d="M-36-20C-54-30-68-18-67 0-66 14-60 22-52 26-50 10-44-2-36-20Z"/><path d="M36-20C54-30 68-18 67 0 66 14 60 22 52 26 50 10 44-2 36-20Z"/></g></g>
+    <g id="ties" fill="#DC1E17"><ellipse cx="-40" cy="-19" rx="5" ry="6"/><ellipse cx="40" cy="-19" rx="5" ry="6"/></g>
+    <!-- 手（にぎった手・置いた手） -->
+    <g id="grip"><path d="M-8-5C-7-10 5-11 8-7S10 6 6 9-7 10-9 6-9-1-8-5Z" fill="#f9d5b8"/><path d="M0-4.5H8.5M0 0H9.5M0 4.5H8" stroke="#dd9f78" stroke-width="1.5" stroke-linecap="round"/></g>
+    <g id="rest"><path d="M-10 2C-10-6-4-9 2-9S11-4 11 2C11 8 8 9 6 8 4 10 1 10 0 8-2 10-5 10-6 8-9 8-10 6-10 2Z" fill="#f9d5b8"/><path d="M-5 8V3M.5 8V3M6 8V3" stroke="#dd9f78" stroke-width="1.5" stroke-linecap="round"/></g>
+    <!-- くま：足のうらをこちらへ向けて座る。原点はおしりの下 -->
+    <g id="bear"><g fill="#a06f47"><circle cx="-24" cy="-108" r="12"/><circle cx="24" cy="-108" r="12"/></g><g fill="#dcb48a"><circle cx="-24" cy="-107" r="6.5"/><circle cx="24" cy="-107" r="6.5"/></g>
+      <path d="M-22-64C-34-48-38-24-34-10-28 2 28 2 34-10 38-24 34-48 22-64Z" fill="#b07d52"/><path d="M14-64H22C34-48 38-24 34-10 31-4 22-1 12 0 24-18 24-44 14-64Z" fill="#9a6a43"/><ellipse cy="-28" rx="20" ry="24" fill="#dcb48a"/>
+      <g fill="#b98558"><path d="M-24-58C-38-54-46-38-45-26-44-18-34-18-31-26-29-36-24-44-20-50Z"/></g><path d="M24-58C38-54 46-38 45-26 44-18 34-18 31-26 29-36 24-44 20-50Z" fill="#a3724a"/>
+      <g fill="#b98558"><ellipse cx="-27" cy="-9" rx="17" ry="16"/><ellipse cx="27" cy="-9" rx="17" ry="16"/></g><g fill="#dcb48a"><ellipse cx="-28" cy="-6" rx="9" ry="8"/><ellipse cx="28" cy="-6" rx="9" ry="8"/><circle cx="-36" cy="-17" r="3"/><circle cx="-28" cy="-20" r="3"/><circle cx="-20" cy="-17" r="3"/><circle cx="36" cy="-17" r="3"/><circle cx="28" cy="-20" r="3"/><circle cx="20" cy="-17" r="3"/></g>
+      <path d="M-35-84C-35-104-20-114 0-114S35-104 35-84-18-56 0-56-35-64-35-84Z" fill="none"/><ellipse cy="-85" rx="35" ry="29" fill="#b98558"/><ellipse cy="-76" rx="16" ry="12" fill="#f0d6b4"/><ellipse cy="-82" rx="5.5" ry="4" fill="#231815"/><path d="M0-78V-74M-6-73Q-3-69 0-74 3-69 6-73" fill="none" stroke="#231815" stroke-width="1.9" stroke-linecap="round"/><circle cx="-15" cy="-89" r="3.2" fill="#231815"/><circle cx="15" cy="-89" r="3.2" fill="#231815"/></g>
+    <!-- 桜 -->
+    <g id="sakura"><g fill="#fff3f3"><path id="petal" d="M0 0C-13-8-11-21-4-23L0-19 4-23C11-21 13-8 0 0Z"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/></g><circle r="4" fill="#ef9fa4"/></g>
+  </defs>
+
+  <symbol id="s-birthday" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#FFC9D1"/><path d="M0 0H190L60 300H0Z" fill="#fff" opacity=".28"/>
+    <path d="M-5 14Q200 78 405 14" fill="none" stroke="#231815" stroke-width="2"/>
+    <path d="M28 24L62 32 40 58Z" fill="#FFD100"/><path d="M96 38L131 43 110 70Z" fill="#0B5CAD"/><path d="M268 43L303 38 290 69Z" fill="#DC1E17"/><path d="M336 32L370 24 360 57Z" fill="#FFD100"/>
+    <g transform="translate(200 124) scale(1.16)">
+      <use href="#tails"/><use href="#neck"/>
+      <path d="M-52 86Q-62 98-65 118M52 86Q62 98 65 118" fill="none" stroke="#f6ccab" stroke-width="14" stroke-linecap="round"/>
+      <path d="M-15 45C-28 51-44 52-51 64-54 90-48 120-46 150H46C48 120 54 90 51 64 44 52 28 51 15 45Q0 58-15 45Z" fill="#fff"/>
+      <path d="M-39 66L-54 86M39 66L54 86" fill="none" stroke="#fff" stroke-width="23" stroke-linecap="round"/><path d="M-37 78L-46 94M37 78L46 94" fill="none" stroke="#d8cabb" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-15 45Q0 58 15 45" fill="none" stroke="#0B5CAD" stroke-width="4"/>
+      <use href="#face"/><use href="#h-girl"/><use href="#ties"/><use href="#joy"/>
+      <path d="M-19-50L2-93 21-50Q1-42-19-50Z" fill="#0B5CAD"/><path d="M2-93L21-50Q15-47 8-46Z" fill="#084886"/><path d="M-10-69L12-71M-15-58L17-60" stroke="#FFC9D1" stroke-width="3.5"/><circle cx="2" cy="-94" r="6" fill="#fff"/>
+    </g>
+    <path d="M0 246H400V300H0Z" fill="#F29BA8"/><path d="M0 246H400V250H0Z" fill="#F7B4BE"/>
+    <path d="M126 240L121 258M274 240L279 258" stroke="#f6ccab" stroke-width="16" stroke-linecap="round"/><use href="#rest" transform="translate(120 262) scale(1.2)"/><use href="#rest" transform="translate(280 262) scale(-1.2 1.2)"/>
+    <ellipse cx="206" cy="281" rx="72" ry="12" fill="#D97787" opacity=".6"/><ellipse cx="200" cy="274" rx="68" ry="15" fill="#fff"/><ellipse cx="200" cy="272" rx="58" ry="11" fill="#eee4da"/>
+    <path d="M150 226V268A50 11 0 00250 268V226Z" fill="#fffaf0"/><path d="M228 226H250V268Q246 274 228 277Z" fill="#ecdcc6"/>
+    <path d="M150 226V238Q158 252 167 241 175 256 184 245 192 259 201 246 209 259 217 245 226 255 234 241 243 251 250 238V226Z" fill="#DC1E17"/><ellipse cx="200" cy="226" rx="50" ry="11" fill="#F0483F"/>
+    <g fill="#0B5CAD"><path d="M172 202h6v25h-6zM197 198h6v25h-6zM222 202h6v25h-6z"/></g><g fill="#FFD100"><path d="M175 186q8 10 0 15-8-5 0-15zM200 182q8 10 0 15-8-5 0-15zM225 186q8 10 0 15-8-5 0-15z"/></g>
+  </symbol>
+
+  <symbol id="s-family" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#BDE3F7"/><path d="M0 0H150L20 300H0Z" fill="#fff" opacity=".3"/>
+    <!-- お母さん -->
+    <g transform="translate(272 112)">
+      <path d="M-40-6C-44-40-26-55 0-55S44-40 40-6C42 24 48 44 42 62 24 72-24 72-42 62-48 44-42 24-40-6Z" fill="#4d2f23"/>
+      <path d="M-11 30H11V56L24 62 0 84-24 62-11 56Z" fill="#f6ccab"/><path d="M-11 38Q0 52 11 38V50Q0 58-11 50Z" fill="#dfa07a"/>
+      <path d="M-17 58C-34 65-54 66-62 82-70 110-72 150-74 200H74C72 150 70 110 62 82 54 66 34 65 17 58Q0 78-17 58Z" fill="#fffaf0"/><path d="M42 108C46 134 47 166 46 200H74C73 150 70 110 62 84 56 92 46 100 42 108Z" fill="#f1e6d6"/><path d="M42 108C46 134 47 166 46 200" fill="none" stroke="#cdbba3" stroke-width="2.5" stroke-linecap="round"/>
+      <use href="#face-a"/><path d="M-36 6C-44-34-26-53 0-53S44-34 36 6C35-12 28-26 10-36 0-22-18-12-31-10-34-6-36 0-36 6Z" fill="#5d3b2d"/><use href="#joy" transform="translate(0 2) scale(.96)"/>
+    </g>
+    <!-- お父さん -->
+    <g transform="translate(130 96)">
+      <path d="M-14 30H14V64H-14Z" fill="#f0c29d"/><path d="M-14 38Q0 54 14 38V50Q0 60-14 50Z" fill="#d89b74"/>
+      <path d="M-20 60C-36 67-58 69-70 80-82 92-84 118-87 148-89 170-88 190-87 210H87C88 190 89 170 87 148 84 118 82 92 70 80 58 69 36 67 20 60Q0 82-20 60Z" fill="#0B5CAD"/><path d="M-50 112C-54 136-57 168-56 210M50 112C54 136 57 168 56 210" fill="none" stroke="#083D73" stroke-width="2.5" stroke-linecap="round"/><path d="M-20 60Q0 82 20 60" fill="none" stroke="#083D73" stroke-width="5"/>
+      <use href="#face-a"/><path d="M-36 0C-42-34-28-54 2-54S44-32 36 0C35-8 33-14 29-20 18-18 4-22-4-28-10-22-20-18-29-19-33-13-35-6-36 0Z" fill="#33221c"/><g stroke="#33221c" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-22-9q7-4 13-1M9-10q6-3 13 1"/></g><use href="#joy" transform="translate(0 3) scale(.96)"/>
+    </g>
+    <!-- 子ども -->
+    <g transform="translate(204 198) scale(.86)">
+      <use href="#tails"/><use href="#neck"/><path d="M-15 45C-28 51-44 52-51 64-57 90-60 110-62 140H62C60 110 57 90 51 64 44 52 28 51 15 45Q0 58-15 45Z" fill="#FFD100"/><path d="M32 51C42 53 48 56 51 64 57 90 60 110 62 140H40C46 110 42 80 32 51Z" fill="#EDB800"/><path d="M-15 45Q0 58 15 45" fill="none" stroke="#fff" stroke-width="4"/>
+      <use href="#face"/><use href="#h-girl"/><use href="#ties"/><use href="#joy"/>
+    </g>
+  </symbol>
+
+  <symbol id="s-kids" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#FFD100"/><path d="M0 0H170L50 300H0Z" fill="#fff" opacity=".2"/>
+    <g transform="translate(206 104) scale(1.4)">
+      <use href="#neck"/>
+      <g clip-path="url(#c-body)"><path d="M-70 40H70V200H-70Z" fill="#fff"/><path d="M-60 74Q0 82 60 74M-60 96Q0 104 60 96M-60 118Q0 126 60 118" fill="none" stroke="#0B5CAD" stroke-width="8"/><path d="M32 45H60V200H30C42 130 42 80 32 45Z" fill="#231815" opacity=".09"/></g>
+      <path d="M-15 45Q0 58 15 45" fill="none" stroke="#0B5CAD" stroke-width="4"/>
+      <use href="#face"/><use href="#h-boy"/><use href="#joy"/>
+      <use href="#bear" transform="translate(0 150) scale(.86)"/>
+      <path d="M-42 67Q-62 92-60 112-48 122-26 116M42 67Q62 92 60 112 48 122 26 116" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#c9bdb0" stroke-width="2" stroke-linecap="round"><path d="M-36 78Q-51 96-50 107-44 111-28 106M36 78Q51 96 50 107 44 111 28 106M-26 127Q-38 131-48 129M26 127Q38 131 48 129"/></g><g stroke="#0B5CAD" stroke-width="7"><path d="M-61 79L-44 89M-70 101L-51 102M-40 110L-39 128M61 79L44 89M70 101L51 102M40 110L39 128"/></g>
+      <use href="#grip" transform="translate(-15 114) scale(1.15)"/><use href="#grip" transform="translate(15 114) scale(-1.15 1.15)"/>
+    </g>
+  </symbol>
+
+  <symbol id="s-entry" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#FFD6DC"/><path d="M0 0H160L30 300H0Z" fill="#fff" opacity=".35"/>
+    <path d="M404 40Q340 44 276 6M344 36Q352 60 372 78" fill="none" stroke="#7b5142" stroke-width="7" stroke-linecap="round"/>
+    <use href="#sakura" transform="translate(298 26)"/><use href="#sakura" transform="translate(336 48) rotate(30) scale(1.1)"/><use href="#sakura" transform="translate(378 34) rotate(10) scale(1.1)"/><use href="#sakura" transform="translate(374 84) rotate(50) scale(.9)"/>
+    <g fill="#fff"><use href="#petal" transform="translate(70 90) rotate(50) scale(.6)"/><use href="#petal" transform="translate(318 168) rotate(-40) scale(.6)"/><use href="#petal" transform="translate(84 214) rotate(100) scale(.6)"/></g>
+    <g transform="translate(200 128) scale(1.32)">
+      <path d="M-42-10C-46-40-28-54 0-54S46-40 42-10C43 12 46 26 42 36 28 44-28 44-42 36-46 26-43 12-42-10Z" fill="#4d2f23"/><use href="#neck"/>
+      <path d="M-46 70Q-60 96-60 140" fill="none" stroke="#0B5CAD" stroke-width="22" stroke-linecap="round"/>
+      <path d="M-15 45C-28 51-44 52-51 64-56 90-56 120-58 150H58C56 120 56 90 51 64 44 52 28 51 15 45Q0 58-15 45Z" fill="#0B5CAD"/>
+      <path d="M-36 53L38 150" stroke="#FFD100" stroke-width="8"/>
+      <path d="M-15 44C-26 49-30 60-22 68-12 72-2 64 0 55 2 64 12 72 22 68 30 60 26 49 15 44Q0 57-15 44Z" fill="#fff"/><path d="M-4 60l4-5 4 5-4 5z" fill="#DC1E17"/>
+      <path d="M44 66Q56 86 55 110Q42 117 22 107" fill="none" stroke="#0B5CAD" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 100Q36 104 25 98" fill="none" stroke="#083D73" stroke-width="2.2" stroke-linecap="round"/><path d="M25 98L20 115" stroke="#fff" stroke-width="4" stroke-linecap="round"/><use href="#grip" transform="translate(6 104) rotate(20) scale(-1.1 1.1)"/>
+      <use href="#face"/><path d="M-41 4C-44-20-36-36 0-38S44-20 41 4C38-8 34-14 30-17 10-13-10-13-30-17-34-14-38-8-41 4Z" fill="#5d3b2d"/><use href="#calm"/>
+      <path d="M-40-26C-41-56-24-68 0-68S41-56 40-26Q0-36-40-26Z" fill="#FFD100"/><path d="M14-66C32-62 41-50 40-26Q33-29 25-30C29-46 25-58 14-66Z" fill="#EDB800"/><path d="M-40-34Q0-44 40-34V-25Q0-35-40-25Z" fill="#0B5CAD"/><path d="M-40-27Q0-37 40-27C52-24 57-18 56-14 40-22 20-25 0-25S-40-22-56-14C-57-18-52-24-40-27Z" fill="#FFDF4D"/>
+    </g>
+  </symbol>
+
+  <symbol id="s-baby" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#FFE36E"/><path d="M0 0H210L110 196H0Z" fill="#fff" opacity=".35"/>
+    <path d="M0 196H400V300H0Z" fill="#fffaf0"/><path d="M0 196H400V201H0Z" fill="#EBCB4A"/>
+    <ellipse cx="204" cy="268" rx="112" ry="14" fill="#EBCB4A" opacity=".8"/>
+    <!-- 胴体 -->
+    <path d="M172 150C154 156 146 176 144 204 142 234 150 256 170 260H230C250 256 258 234 256 204 254 176 246 156 228 150Z" fill="#4DB04A"/><path d="M228 150C246 156 254 176 256 204 258 234 250 256 230 260H216C236 236 238 184 228 150Z" fill="#3B9138"/>
+    <!-- 前に曲げた足 -->
+    <path d="M166 238Q116 228 114 246 116 262 152 262" fill="none" stroke="#46A443" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/><path d="M234 238Q284 228 286 246 284 262 248 262" fill="none" stroke="#3B9138" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 248Q146 242 164 247M272 248Q254 242 236 247" fill="none" stroke="#2A7228" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#fff"><ellipse cx="166" cy="264" rx="17" ry="14"/><ellipse cx="234" cy="264" rx="17" ry="14"/></g><g fill="none" stroke="#FFD100" stroke-width="4" stroke-linecap="round"><path d="M154 253Q149 264 154 275M246 253Q251 264 246 275"/></g>
+    <!-- ボールを持つ腕 -->
+    <path d="M160 172Q138 190 140 206 150 218 168 212M240 172Q262 190 260 206 250 218 232 212" fill="none" stroke="#4DB04A" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 184Q153 194 154 200 160 203 168 200M236 184Q247 194 246 200 240 203 232 200" fill="none" stroke="#2A7228" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="200" cy="212" r="27" fill="#FFD100"/><path d="M200 185A27 27 0 01200 239Q220 212 200 185Z" fill="#EDB800"/><path d="M174 206Q200 218 226 206" fill="none" stroke="#fff" stroke-width="6"/>
+    <use href="#grip" transform="translate(174 214) scale(1.2)"/><use href="#grip" transform="translate(226 214) scale(-1.2 1.2)"/>
+    <!-- 頭 -->
+    <path d="M170 150Q200 176 230 150V158Q200 184 170 158Z" fill="#2A7228"/>
+    <g transform="translate(200 108) scale(1.25)"><g fill="#efbb95"><ellipse cx="-43" cy="6" rx="6" ry="8"/><ellipse cx="43" cy="6" rx="6" ry="8"/></g><path d="M-42-6C-42-31-24-45 0-45S42-31 42-6C43 0 45 5 44 13 42 30 21 39 0 39S-42 30-44 13C-45 5-43 0-42-6Z" fill="#f9d5b8"/><path d="M-27-35C-16-48 16-49 27-35 17-31 10-35 5-28 0-34-14-29-27-35Z" fill="#8a5f45"/><path d="M2-44q-2-9 7-10" fill="none" stroke="#8a5f45" stroke-width="3" stroke-linecap="round"/><use href="#joy" transform="translate(0 4)"/></g>
+  </symbol>
+
+  <symbol id="s-gaze" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#8FD3F5"/><g fill="#fff" opacity=".6"><path d="M300 60a18 18 0 0134-8 22 22 0 0140 8 13 13 0 010 24H300a12 12 0 010-24z"/><path d="M16 84a12 12 0 0124-5 15 15 0 0128 5 9 9 0 010 17H16a9 9 0 010-17z"/></g><path d="M0 206Q120 180 260 198T400 194V300H0Z" fill="#6CC24A"/><path d="M0 246Q180 224 400 244V300H0Z" fill="#3FA535"/>
+    <g transform="translate(166 118) scale(1.34)">
+      <use href="#neck"/>
+      <path d="M-46 70Q-60 96-60 150" fill="none" stroke="#DC1E17" stroke-width="22" stroke-linecap="round"/>
+      <path d="M-15 45C-28 51-44 52-51 64-54 90-50 120-50 150H50C50 120 54 90 51 64 44 52 28 51 15 45Q0 58-15 45Z" fill="#DC1E17"/><path d="M-47 88Q-44 118-48 150" fill="none" stroke="#A3120D" stroke-width="2.5"/><path d="M-15 45Q0 58 15 45" fill="none" stroke="#fff" stroke-width="4"/>
+      <g transform="rotate(4)"><use href="#face"/><use href="#h-boy"/><use href="#look"/></g>
+      <path d="M76 92Q80 60 77 30" stroke="#5d8a3d" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path d="M41 67Q58 94 66 114 77 110 76 92" fill="none" stroke="#DC1E17" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 78Q45 98 52 118L48 150M67 92L66 100" fill="none" stroke="#A3120D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 89H86" stroke="#fff" stroke-width="5" stroke-linecap="round"/><use href="#grip" transform="translate(76 78) scale(-1.1 1.1)"/>
+      <g transform="translate(77 16)"><circle r="18" fill="#fff" opacity=".75"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M0-19V19M-19 0H19M-13.5-13.5L13.5 13.5M13.5-13.5L-13.5 13.5M-7-17.6L7 17.6M7-17.6L-7 17.6M-17.6-7L17.6 7M17.6-7L-17.6 7"/></g><circle r="4" fill="#b08a5c"/></g>
+    </g>
+    <g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M312 128l10-8m-4-5l4 5 6 0m-6 0l5-6M338 154l10-6m-3-5l3 5 6 1m-6-1l6-5M352 108l9-7m-3-5l3 5 6 0m-6 0l5-5"/></g>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">本文へ<wbr>移動</a>
+<header id="bar">
+  <a class="logo" href="#top"><img src="images/logo.svg" alt="Memor Studio（メモアスタジオ）" width="118" height="48"></a>
+  <nav aria-label="メイン"><ul><li><a href="pages/about.html">私たちに<wbr>ついて</a></li><li><a href="pages/plan.html">撮影プラン</a></li><li><a href="pages/album.html">フォト商品</a></li><li><a href="#faq">よく<wbr>ある<wbr>質問</a></li><li><a href="#access">アクセス</a></li><li><a href="pages/contact.html">お問い合わせ</a></li></ul></nav>
+  <a class="ico acc" href="pages/login.html" data-account aria-label="ログイン"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M3.500 21c.8-5 4-7 8.500-7s7.700 2 8.500 7"/></svg></a>
+  <a class="ico" href="pages/cart.html" data-cart aria-label="カート"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="badge" data-count hidden>0</span></a>
+  <a class="btn" href="pages/reserve.html">予約する</a>
+  <button class="btn sub" id="menu" type="button" aria-expanded="false" aria-controls="sheet">メニュー</button>
+</header>
+<div id="sheet" role="dialog" aria-modal="true" aria-label="メニュー" hidden><button class="btn sub" id="close" type="button">閉じる</button><ul><li><a href="pages/about.html">私たちに<wbr>ついて</a></li><li><a href="pages/plan.html">撮影プラン</a></li><li><a href="pages/album.html">フォト商品</a></li><li><a href="#faq">よく<wbr>ある<wbr>質問</a></li><li><a href="#access">アクセス</a></li><li><a href="pages/contact.html">お問い合わせ</a></li><li><a href="pages/login.html" data-account>ログイン</a></li><li><a href="pages/cart.html">カート</a></li></ul></div>
+
+<main id="main">
+  <button class="demo-open" type="button" aria-haspopup="dialog" aria-controls="demo-m">採用ご担当者さまへ</button>
+  <dialog class="demo-m" id="demo-m" aria-labelledby="demo-h"><div class="in">
+    <button class="x" type="button" data-close aria-label="閉じる">×</button>
+    <p class="tag2">デモサイト</p>
+    <h2 id="demo-h">採用ご担当者さまへ</h2>
+    <p>本サイトは、<wbr>架空の<wbr>フォトスタジオ<wbr>「Memor Studio」の<wbr>デモサイトです。<wbr>実際の<wbr>ご注文・決済は<wbr>行われません。<wbr>ログインなしで、<wbr>会員向けの<wbr>機能まで<wbr>ご覧いただけます。</p>
+    <ul><li><a href="pages/mypage.html#demo"><b>マイページ</b><span>見本の<wbr>会員で、<wbr>撮影データ・保管期限・購入履歴・<wbr>お知らせを<wbr>確認できます。</span></a></li>
+      <li><a href="pages/reserve.html"><b>予約フォーム</b><span>第3希望までの<wbr>日程入力と、<wbr>お見積金額の<wbr>自動計算を<wbr>試せます。</span></a></li>
+      <li><a href="pages/album.html"><b>フォト商品の<wbr>注文</b><span>仕様を<wbr>選ぶと<wbr>プレビューと<wbr>料金の<wbr>内訳が<wbr>変わり、<wbr>カートから<wbr>お届け先の<wbr>入力まで<wbr>進めます。</span></a></li></ul>
+    <div class="row-b"><button class="btn" type="button" data-close autofocus>サイトを<wbr>見る</button></div>
+  </div></dialog>
+  <script>{
+    const d = document.getElementById('demo-m'), open = () => { try { d.showModal(); } catch { d.setAttribute('open', ''); } };
+    document.querySelector('.demo-open').addEventListener('click', open);
+    d.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => d.close()));
+    d.addEventListener('click', e => { if (e.target === d) d.close(); });
+    let seen = false; try { seen = sessionStorage.getItem('memor-demo') === '1'; sessionStorage.setItem('memor-demo', '1'); } catch {}
+    if (!seen) open();
+  }</script>
+  <button class="scroll-cue" type="button" aria-label="下へスクロール"><span>SCROLL</span><i aria-hidden="true"></i></button>
+  <script>{
+    const cue = document.querySelector('.scroll-cue'); let idle;
+    const end = () => innerHeight + scrollY >= document.documentElement.scrollHeight - 240;
+    const show = () => cue.classList.toggle('off', end());
+    let y = scrollY; addEventListener('scroll', () => { if (Math.abs(scrollY - y) < 4) return; y = scrollY; cue.classList.add('off'); clearTimeout(idle); idle = setTimeout(show, 2500); }, {passive: true});
+    cue.addEventListener('click', () => scrollBy({top: innerHeight * .8, behavior: 'smooth'}));
+    addEventListener('DOMContentLoaded', show); addEventListener('load', show);
+  }</script>
+  <section id="top">
+    <div class="stage"><div class="track">
+      <div class="intro">
+        <h1><span>家族の<wbr>「今」を、</span><br><span>記憶に、<wbr>記録に。</span><svg class="mk d" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9C40 2 74 12 112 7S170 4 197 8"/></svg></h1>
+        <p class="kv-brand"><img src="images/wordmark.svg" alt="Memor Studio" width="176" height="100"></p>
+        <div class="offer"><p class="from-p"><small>撮影料・写真データ込み</small><b>13,200</b>円〜<wbr>（税込）</p>
+        <div class="acts"><a class="btn" href="pages/reserve.html">撮影を<wbr>予約する</a><a class="btn sub" href="#plan">撮影プランを<wbr>見る</a></div></div>
+      </div>
+      <div class="scroller" tabindex="0" role="group" aria-label="0歳から4歳までの成長の写真">
+        <p class="hint"><span class="pen">子どもの<wbr>成長は、<wbr>あっと<wbr>いう間。</span></p>
+        <ol class="grow" id="grow"></ol>
+      </div>
+    </div></div>
+  </section>
+
+  <section id="about" aria-labelledby="h-about"><div class="about">
+    <div class="splash">
+      <svg class="blob" viewBox="0 0 640 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFD100" d="M604 232C612 300 588 352 552 398S466 462 396 478 262 478 200 486 98 452 60 392 26 290 34 216 66 92 142 62 270 48 340 28 486 22 538 78 596 164 604 232Z"/></svg>
+      <h2 id="h-about"><span>写真を<wbr>撮った、</span><br><span>その<wbr>先まで。</span><svg class="mk d" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C36 2 64 12 100 7S166 4 197 8"/></svg> <small>私たちに<wbr>ついて</small></h2>
+      <p class="lead">写真を<wbr>気軽に<wbr>撮影できる<wbr>一方、<wbr>データの<wbr>まま<wbr>保存され、<wbr>見返す<wbr>機会が<wbr>少なくなっている<wbr>ことも<wbr>あります。<wbr>Memor Studioが<wbr>大切に<wbr>しているのは、<wbr>写真を<wbr>残した<wbr>後の<wbr>時間。<wbr>家族が<wbr>何度も<wbr>見返し、<wbr>その<wbr>たびに笑<wbr>顔に<wbr>なれる。<wbr>そんな<wbr>思い出づくりを<wbr>お手伝いします。</p>
+      <a class="btn" href="pages/about.html">私たちに<wbr>ついて<wbr>詳しく</a>
+    </div>
+    <div class="pair" id="pair"></div>
+  </div></section>
+
+  <section id="feature" aria-labelledby="h-feat"><div class="f-stage">
+    <div>
+      <h2 id="h-feat"><span>いつもの笑<wbr>顔も、</span><br><span>特別な<wbr>一枚に。</span> <small>Memor Studioの<wbr>3つの<wbr>特徴</small></h2>
+      <ol class="f-list">
+        <li><i aria-hidden="true">1</i><h3><button type="button" aria-pressed="false">撮影が<wbr>先、<wbr>お楽しみは<wbr>あとで</button></h3><p>お着替えを<wbr>したら、<wbr>集中できる<wbr>うちに<wbr>テンポよく<wbr>撮影します。<wbr>おもちゃで<wbr>遊ぶのは、<wbr>撮影の<wbr>あとの<wbr>お楽しみです。</p></li>
+        <li><i aria-hidden="true">2</i><h3><button type="button" aria-pressed="false">その<wbr>子らしい<wbr>表情を<wbr>残す</button></h3><p>ポーズを<wbr>決めた<wbr>写真だけでなく、<wbr>ふとしたしぐさや<wbr>真剣な<wbr>表情も<wbr>撮影します。</p></li>
+        <li><i aria-hidden="true">3</i><h3><button type="button" aria-pressed="false">撮った<wbr>後も、<wbr>毎日<wbr>楽しめる</button></h3><p>フォトアルバムや<wbr>デジタルフォトフレームで、<wbr>写真を<wbr>暮らしの<wbr>中に<wbr>残せます。</p></li>
+      </ol>
+    </div>
+    <div class="f-pic"><svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="机の上のくまのぬいぐるみの横で、家族写真のフレームを持って笑う女の子のイラスト">
+      <rect width="400" height="440" fill="#BDE3F7"/><path d="M0 0H190L40 440H0Z" fill="#fff" opacity=".28"/>
+      <g transform="translate(218 146) scale(1.66)">
+        <use href="#tails"/><use href="#neck"/>
+        <path d="M-15 45C-28 51-44 52-51 64-54 90-48 120-46 160H46C48 120 54 90 51 64 44 52 28 51 15 45Q0 58-15 45Z" fill="#00854A"/><path d="M-15 45Q0 58 15 45" fill="none" stroke="#fff" stroke-width="4"/>
+        <use href="#face"/><use href="#h-girl"/><g fill="#FFD100"><ellipse cx="-40" cy="-19" rx="5" ry="6"/><ellipse cx="40" cy="-19" rx="5" ry="6"/></g><use href="#joy"/>
+      </g>
+      <path d="M0 384H400V440H0Z" fill="#d7a878"/><path d="M0 384H400V391H0Z" fill="#e8c094"/>
+      <path d="M148 410H300L316 418H140Z" fill="#b98856" opacity=".7"/>
+      <rect x="152" y="304" width="134" height="108" rx="6" fill="#fffaf0"/><path d="M286 310V406L291 403V313Z" fill="#d8c7b0"/><svg x="162" y="314" width="114" height="86" viewBox="0 0 400 300"><use href="#s-family" width="400" height="300"/></svg>
+      <path d="M150 259Q114 302 114 334 120 360 142 362M286 259Q322 302 322 334 316 360 294 362" fill="none" stroke="#00854A" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/><path d="M161 274Q131 310 131 333 133 344 144 345M275 274Q305 310 305 333 303 344 292 345" fill="none" stroke="#005C33" stroke-width="3.2" stroke-linecap="round"/><path d="M144 348V376M292 348V376" stroke="#fff" stroke-width="6" stroke-linecap="round"/><use href="#grip" transform="translate(154 362) scale(1.75)"/><use href="#grip" transform="translate(286 362) scale(-1.75 1.75)"/>
+      <ellipse cx="66" cy="417" rx="56" ry="8" fill="#b98856" opacity=".7"/><use href="#bear" transform="translate(62 416) scale(1.12)"/>
+      <g class="mk"><path pathLength="1" d="M64 268C8 264-2 320 2 366S40 432 84 430 124 350 118 310 92 262 56 272"/></g>
+      <g class="mk"><path pathLength="1" d="M222 52C126 46 94 102 98 154S164 234 236 230 340 172 336 118 282 48 208 57"/></g>
+      <g class="mk"><path pathLength="1" d="M222 290C146 284 130 318 134 362S188 426 242 424 310 396 308 350 284 292 210 294"/></g>
+    </svg></div>
+  </div></section>
+
+  <section id="plan" aria-labelledby="h-plan"><div class="plan">
+    <div>
+      <h2 id="h-plan"><span>残したい<wbr>日から、</span><br><span>選べます。</span> <small>撮影プランと<wbr>料金</small></h2>
+      <p class="lead">料金には、<wbr>撮影料と<wbr>写真データが<wbr>含まれます。</p>
+      <a class="btn" href="pages/plan.html">プランを<wbr>比べる</a>
+      <p class="note">表示価格は<wbr>すべて<wbr>税込です。<wbr>土日祝日も<wbr>同一料金です。</p>
+    </div>
+    <div class="rows"><span class="mark" aria-hidden="true"></span><ul id="plans"><li><div class="st"><svg viewBox="70 20 270 270" preserveAspectRatio="xMidYMid slice" role="img" aria-label="誕生日フォトのイメージ"><use href="#s-birthday" width="400" height="300"/></svg></div>
+      <div><h3><a href="pages/plan-birthday.html">誕生日フォト</a></h3><p>その<wbr>年だけの<wbr>顔を、<wbr>ケーキや<wbr>飾りと<wbr>一緒に。</p><dl><div><dt>撮影</dt><dd>約60分</dd></div><div><dt>データ</dt><dd>20カット</dd></div><div><dt>人数</dt><dd>3名まで</dd></div><div><dt>出張撮影</dt><dd>＋11,000円〜</dd></div></dl></div>
+      <div class="buy"><b>16,500<span>円<wbr>（税込）</span></b><a href="pages/plan-birthday.html" aria-label="誕生日フォトを詳しく見る">詳しく<wbr>見る</a><a href="pages/reserve.html#birthday" aria-label="誕生日フォトを予約する">予約する</a></div></li>
+    <li><div class="st b"><svg viewBox="70 20 270 270" preserveAspectRatio="xMidYMid slice" role="img" aria-label="家族写真のイメージ"><use href="#s-family" width="400" height="300"/></svg></div>
+      <div><h3><a href="pages/plan-family.html">家族写真</a></h3><p>撮る<wbr>側に<wbr>なりがちな<wbr>パパと<wbr>ママも、<wbr>今日は<wbr>一緒に。</p><dl><div><dt>撮影</dt><dd>約60分</dd></div><div><dt>データ</dt><dd>25カット</dd></div><div><dt>人数</dt><dd>6名まで</dd></div><div><dt>出張撮影</dt><dd>＋11,000円〜</dd></div></dl></div>
+      <div class="buy"><b>19,800<span>円<wbr>（税込）</span></b><a href="pages/plan-family.html" aria-label="家族写真を詳しく見る">詳しく<wbr>見る</a><a href="pages/reserve.html#family" aria-label="家族写真を予約する">予約する</a></div></li>
+    <li><div class="st"><svg viewBox="70 20 270 270" preserveAspectRatio="xMidYMid slice" role="img" aria-label="キッズポートレートのイメージ"><use href="#s-kids" width="400" height="300"/></svg></div>
+      <div><h3><a href="pages/plan-kids.html">キッズポートレート</a></h3><p>記念日でなくても。<wbr>いつもの<wbr>その<wbr>子を<wbr>撮ります。</p><dl><div><dt>撮影</dt><dd>約45分</dd></div><div><dt>データ</dt><dd>15カット</dd></div><div><dt>人数</dt><dd>2名まで</dd></div><div><dt>出張撮影</dt><dd>＋11,000円〜</dd></div></dl></div>
+      <div class="buy"><b>13,200<span>円<wbr>（税込）</span></b><a href="pages/plan-kids.html" aria-label="キッズポートレートを詳しく見る">詳しく<wbr>見る</a><a href="pages/reserve.html#kids" aria-label="キッズポートレートを予約する">予約する</a></div></li>
+    <li><div class="st b"><svg viewBox="70 20 270 270" preserveAspectRatio="xMidYMid slice" role="img" aria-label="入園・卒園・季節の記念のイメージ"><use href="#s-entry" width="400" height="300"/></svg></div>
+      <div><h3><a href="pages/plan-anniversary.html">入園・卒園・季節の<wbr>記念</a></h3><p>少し<wbr>大きな<wbr>制服も、<wbr>節目の<wbr>姿と<wbr>して<wbr>残します。</p><dl><div><dt>撮影</dt><dd>約60分</dd></div><div><dt>データ</dt><dd>20カット</dd></div><div><dt>人数</dt><dd>3名まで</dd></div><div><dt>出張撮影</dt><dd>＋11,000円〜</dd></div></dl></div>
+      <div class="buy"><b>16,500<span>円<wbr>（税込）</span></b><a href="pages/plan-anniversary.html" aria-label="入園・卒園・季節の記念を詳しく見る">詳しく<wbr>見る</a><a href="pages/reserve.html#anniversary" aria-label="入園・卒園・季節の記念を予約する">予約する</a></div></li>
+    </ul></div>
+    <div class="outcard"><div class="st b slap" style="--r:-2deg"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="原っぱで綿毛を持つ男の子のイラスト"><use href="#s-gaze" width="400" height="300"/></svg></div>
+      <div><h3>公園や<wbr>ご自宅での<wbr>出張撮影</h3><p>すべての<wbr>撮影プランで、<wbr>出張撮影を<wbr>ご利用いただけます。<wbr>撮影時間<wbr>および納品カット数は、<wbr>スタジオ撮影と<wbr>同じです。<wbr>出張先までの<wbr>交通費<wbr>（実費）と、<wbr>施設を<wbr>利用する<wbr>場合は<wbr>施設利用料を、<wbr>別途ご負担いただきます。</p></div>
+      <div><p class="plus"><b>＋11,000</b>円<wbr>（税込）</p><p class="plus-ex">＋ 交通費<wbr>（実費）・施設利用料<wbr>（かかる<wbr>場合）</p><a class="btn sub" href="pages/plan.html#outside">出張撮影に<wbr>ついて<wbr>詳しく</a></div></div>
+  </div></section>
+
+  <section id="gallery" aria-labelledby="h-gallery"><div class="gal">
+    <div>
+      <h2 id="h-gallery"><span>その<wbr>子らしい、</span><br><span>今だけの<wbr>表情。</span><svg class="mk d" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9C40 2 74 12 112 7S170 4 197 8"/></svg> <small>フォトギャラリー</small></h2>
+      <p class="lead">笑った<wbr>顔も、<wbr>真剣なまな<wbr>ざしも。<wbr>何年先でも<wbr>見返したくなる<wbr>一枚を。</p>
+    </div>
+    <ul class="wall" id="wall"></ul>
+  </div></section>
+
+  <section id="products" aria-labelledby="h-prod"><div class="prod">
+    <div>
+      <div class="st slap"><svg viewBox="0 0 720 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜のリビングの棚で、選んだ写真を映すデジタルフォトフレームのイラスト">
+        <rect width="720" height="500" fill="url(#glow)"/><path d="M590 128L440 420H720V190Z" fill="#FFD100" opacity=".22"/>
+        <path d="M0 412H720V500H0Z" fill="#8a5c3e"/><path d="M0 412H720V424H0Z" fill="#b07a54"/><path d="M0 462H720" stroke="#6f4830" stroke-width="3"/><path d="M110 412H520L560 424H80Z" fill="#5f3d29"/>
+        <rect x="104" y="85" width="420" height="327" rx="8" fill="#E0B982" stroke="#A87740" stroke-width="2"/><path d="M105 86L128 109M523 86L500 109M105 411L128 388M523 411L500 388" stroke="#B88A52" stroke-width="2"/><path d="M118 96Q300 92 510 97M116 401Q300 405 512 400M114 120Q111 250 115 380M514 120Q517 250 513 380" fill="none" stroke="#C99A5F" stroke-width="2" opacity=".7"/><rect x="125" y="106" width="378" height="285" fill="#8F6331"/>
+        <svg x="128" y="109" width="372" height="279" viewBox="0 0 400 300"><use id="shown" href="#s-birthday"/></svg>
+        <path d="M644 408V190" stroke="#d3b48c" stroke-width="8"/><ellipse cx="644" cy="410" rx="42" ry="9" fill="#d3b48c"/><path d="M604 108h80l28 90H576z" fill="#ffe09a"/><path d="M660 108h24l28 90h-36z" fill="#FFD100"/>
+        <path d="M28 412h52l-7-58H35z" fill="#DC1E17"/><path d="M54 354Q6 320 16 256 56 290 54 354ZM54 354Q54 284 92 250 106 314 54 354Z" fill="#78a553"/>
+      </svg></div>
+      <div class="pick" role="group" aria-label="フレームに飾る写真を選ぶ"><button type="button" aria-pressed="true" data-s="birthday">3歳の<wbr>誕生日</button><button type="button" aria-pressed="false" data-s="family">家族みんなで</button><button type="button" aria-pressed="false" data-s="entry">入園の<wbr>日</button></div>
+    </div>
+    <div>
+      <h2 id="h-prod"><span>思い出を、</span><br><span>しまわない。</span><svg class="mk d" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C36 2 64 12 100 7S166 4 197 8"/></svg> <small>フォト商品</small></h2>
+      <ul class="items">
+        <li><h3>デジタルフォトフレーム</h3><p>木製の<wbr>フレームです。<wbr>撮影データは<wbr>専用アプリから<wbr>取り込めます。</p></li>
+        <li><h3>アルバム</h3><p>撮影した<wbr>一日を、<wbr>手に<wbr>取って<wbr>見返せる<wbr>一冊に<wbr>まとめます。</p></li>
+      </ul>
+      <a class="btn" href="pages/album.html">フォト商品を<wbr>選ぶ</a>
+    </div>
+  </div></section>
+
+  <section id="flow" aria-labelledby="h-flow">
+    <h2 id="h-flow"><span>はじめてでも、</span><span>安心の<wbr>5ステップ。</span> <small>撮影の<wbr>流れ</small></h2>
+    <ol class="flow">
+      <li><span class="age">1</span><h3>Webから<wbr>撮影予約を<wbr>申し込む</h3><p>撮影プランを<wbr>選び、<wbr>ご希望の<wbr>撮影日時を<wbr>第3希望まで<wbr>お送りください。</p></li>
+      <li><span class="age">2</span><h3>事前の<wbr>確認</h3><p>お子さまの<wbr>性格や、<wbr>ご希望の<wbr>撮影イメージを<wbr>お伺いします。</p></li>
+      <li><span class="age">3</span><h3>来店・準備</h3><p>お着替えと<wbr>身だしなみを<wbr>整えて、<wbr>そのまま<wbr>撮影へ<wbr>進みます。</p></li>
+      <li><span class="age">4</span><h3>撮影</h3><p>お子さまの<wbr>ペースで<wbr>撮影し、<wbr>合間に<wbr>撮れた<wbr>写真を<wbr>ご家族と<wbr>一緒に<wbr>確認します。</p></li>
+      <li><span class="age">5</span><h3>写真の<wbr>お届け</h3><p>ご希望いただいた<wbr>写真を<wbr>含め、<wbr>スタッフが<wbr>選んだ<wbr>写真データを<wbr>マイページに<wbr>お届けします。</p></li>
+      <li class="line" aria-hidden="true"><svg class="dots" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M30 28C110 0 150 76 226 76S340 26 430 28 540 78 632 76 750 26 836 28"/></svg></li>
+    </ol>
+  </section>
+
+  <section id="faq" aria-labelledby="h-faq"><div class="faq">
+    <div class="splash slap" style="--r:-1deg">
+      <svg class="blob" viewBox="0 0 420 420" preserveAspectRatio="none" aria-hidden="true"><path fill="#0B5CAD" d="M398 190C404 240 372 268 358 312S322 378 270 372 206 408 160 404 96 366 66 320 18 250 20 196 46 108 96 76 182 46 234 24 330 22 358 74 392 140 398 190Z"/></svg>
+      <h2 id="h-faq"><span>予約の<wbr>前に、</span><br><span>なんでも。</span> <small>よく<wbr>ある<wbr>質問</small></h2>
+      <svg class="mk d arr" viewBox="0 0 90 40" aria-hidden="true"><path pathLength="1" d="M4 30C28 14 52 12 82 18M66 5L83 18 67 33"/></svg>
+    </div>
+    <div>
+      <details open><summary><h3>人見知りの<wbr>子でも<wbr>撮影できますか？</h3></summary><p>はい。<wbr>いきなりカメラを<wbr>向けず、<wbr>スタッフが<wbr>声を<wbr>かけながら<wbr>少し<wbr>ずつ<wbr>撮影を<wbr>進めます。<wbr>ご家族と<wbr>一緒の<wbr>撮影から<wbr>始める<wbr>ことも<wbr>できます。</p></details>
+      <details><summary><h3>表示料金の<wbr>ほかに<wbr>費用は<wbr>かかりますか？</h3></summary><p>撮影料と<wbr>写真データは、<wbr>プラン料金に<wbr>含まれています。<wbr>フォトアルバムなどの<wbr>商品は、<wbr>ご希望の<wbr>場合のみ<wbr>追加で<wbr>ご購入いただけます。</p></details>
+      <details><summary><h3>公園などでの<wbr>出張撮影は<wbr>できますか？</h3></summary><p>はい。<wbr>すべての<wbr>プランで、<wbr>出張撮影料11,000円<wbr>（税込）を<wbr>追加して<wbr>出張撮影に<wbr>変更できます。<wbr>出張先までの<wbr>交通費<wbr>（実費）は<wbr>別途ご負担いただきます。<wbr>施設利用料が<wbr>かかる<wbr>場合も<wbr>含め、<wbr>金額は<wbr>ご予約時に<wbr>お知らせします。</p></details>
+      <details><summary><h3>衣装は<wbr>持ち込めますか？</h3></summary><p>はい。<wbr>お気に入りの<wbr>服や、<wbr>いつも<wbr>一緒の<wbr>おもちゃを、<wbr>撮影の<wbr>小道具と<wbr>してお持ちいただけます。</p></details>
+      <details><summary><h3>きょうだいや<wbr>祖父母も<wbr>一緒に<wbr>撮影できますか？</h3></summary><p>はい。<wbr>ご参加の<wbr>人数を<wbr>ご予約時に<wbr>お知らせ<wbr>ください。<wbr>プランごとに<wbr>撮影可能人数が<wbr>決まっています。</p></details>
+      <details><summary><h3>子どもの<wbr>体調が<wbr>悪いときは、<wbr>日程を<wbr>変更できますか？</h3></summary><p>はい。<wbr>分かった<wbr>時点で<wbr>スタジオへ<wbr>ご連絡ください。<wbr>日程を<wbr>変更いたします。</p></details>
+      <div class="faq-more"><p>その<wbr>ほかの<wbr>ご質問は、<wbr>お問い合わせフォームまたは<wbr>お電話<wbr>（03-0000-1234）で<wbr>お気軽に<wbr>どうぞ。</p><a class="btn" href="pages/contact.html">お問い合わせフォームへ</a></div>
+    </div>
+  </div></section>
+
+  <section id="access" aria-labelledby="h-access">
+    <div class="come">
+      <div>
+        <h2 id="h-access"><span>スタジオへの</span><br><span>アクセス</span> <small>店舗案内</small></h2>
+        <dl class="shop">
+          <div class="slap"><dt>所在地</dt><dd>〒153-0063　東京都目黒区目黒2丁目　メモアビル1階</dd></div>
+          <div class="slap"><dt>最寄り駅</dt><dd>JR山手線・<wbr>東急目黒線<wbr>「目黒駅」<wbr>西口から<wbr>徒歩8分<br>東急東横線<wbr>「中目黒駅」から<wbr>徒歩15分</dd></div>
+          <div class="slap"><dt>営業時間</dt><dd>10:00〜18:00<wbr>（最終受付 17:00）</dd></div>
+          <div class="slap"><dt>電話</dt><dd>03-0000-1234</dd></div>
+          <div class="slap"><dt>駐車場</dt><dd>専用駐車場は<wbr>ございませんので、<wbr>お近くの<wbr>パーキングを<wbr>ご利用ください</dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <!-- 地図の場所は、次の2か所の「目黒駅」を実際の住所に書き換えます -->
+        <iframe src="https://www.google.com/maps?q=目黒駅&amp;z=16&amp;hl=ja&amp;output=embed" title="スタジオ周辺のGoogleマップ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=目黒駅" target="_blank" rel="noopener">Googleマップで<wbr>開く</a></div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-brand"><a class="logo" href="#top"><img src="images/logo-white.svg" alt="Memor Studio（メモアスタジオ）" width="196" height="80"></a><p class="ft-tag">目黒の、<wbr>子どもと<wbr>家族の<wbr>フォトスタジオ</p>
+      <dl class="ft-info"><div><dt>住所</dt><dd>〒153-0063 東京都目黒区目黒2丁目 メモアビル1階</dd></div><div><dt>電話</dt><dd>03-0000-1234<wbr>（受付 10:00〜18:00）</dd></div></dl>
+      <div class="ft-cta"><a class="btn" href="pages/reserve.html">撮影を<wbr>予約する</a><a class="btn sub" href="pages/contact.html">お問い合わせ</a></div></div>
+    <nav class="ft-col" aria-label="スタジオについて"><p class="ft-h">スタジオに<wbr>ついて</p><ul><li><a href="pages/about.html">私たちに<wbr>ついて</a></li><li><a href="#gallery">ギャラリー</a></li><li><a href="#flow">撮影の<wbr>流れ</a></li><li><a href="#faq">よく<wbr>ある<wbr>質問</a></li><li><a href="#access">アクセス</a></li></ul></nav>
+    <nav class="ft-col" aria-label="撮影プラン"><p class="ft-h">撮影プラン</p><ul><li><a href="pages/plan.html">プラン・料金一覧</a></li><li><a href="pages/plan-birthday.html">誕生日フォト</a></li><li><a href="pages/plan-family.html">家族写真</a></li><li><a href="pages/plan-kids.html">キッズポートレート</a></li><li><a href="pages/plan-anniversary.html">入園・卒園・季節の<wbr>記念</a></li></ul></nav>
+    <nav class="ft-col" aria-label="ご予約・ご注文"><p class="ft-h">ご予約・ご注文</p><ul><li><a href="pages/reserve.html">撮影の<wbr>ご予約</a></li><li><a href="pages/album.html">フォト商品</a></li><li><a href="pages/cart.html">カート</a></li><li><a href="pages/login.html" data-account>ログイン</a></li><li><a href="pages/register.html">会員登録</a></li></ul></nav>
+    <nav class="ft-col" aria-label="ご案内"><p class="ft-h">ご案内</p><ul><li><a href="pages/contact.html">お問い合わせ</a></li><li><a href="pages/privacy.html">写真と<wbr>個人情報の<wbr>扱い</a></li><li><a href="pages/tokushoho.html">特定商取引法に<wbr>基づく<wbr>表記</a></li></ul></nav>
+  </div>
+  <div class="ft-bottom"><p class="note">Memor Studioは、<wbr>Webサイト制作の<wbr>ために<wbr>企画した<wbr>架空の<wbr>ブランドです。<wbr>住所、<wbr>電話番号、<wbr>人名なども<wbr>すべて<wbr>架空の<wbr>もので、<wbr>掲載イラストは<wbr>写真の<wbr>仮素材です。</p><p class="ft-copy"><small>&copy;&ensp;<span class="js-year">2026</span>&ensp;Memor Studio All rights reserved.</small></p></div>
+</footer>
+<script src="js/shop.js"></script>
+<script src="js/home.js"></script>
+<script src="js/common.js"></script>
+
+</body>
+</html>
