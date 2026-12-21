@@ -1,0 +1,5 @@
+# 検索エンジンに載せないための設定（Apacheサーバー用）
+# HTML以外の画像・動画・CSS・JSにも「インデックスしないで」の合図を付けます
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
+</IfModule>
