@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/* ぬいちゃんのお洋服アトリエ */
+/* ぬいちゃんのアトリエ */
 
 .n-app{--ink:#1F3B66;--deep:#142849;--ecru:#F3F0E8;--paper:#FBF9F4;--stitch:#D9A03F;--leather:#A9764A;--brick:#C0533A;--l:max(16px,env(safe-area-inset-left,0px));--r:max(16px,env(safe-area-inset-right,0px));color:#222;font:500 16px/1.55 "Zen Maru Gothic","Hiragino Maru Gothic ProN",Meiryo,sans-serif;-webkit-tap-highlight-color:transparent}
 .n-app *{box-sizing:border-box;min-width:0}
@@ -92,3 +92,11 @@ html.n-lock,html.n-lock body{overflow:hidden}
 #n-home{border-radius:20px;overflow:hidden}
 #n-pv{top:var(--hdh)}
 @media(min-width:860px){#n-pv{height:calc(100vh - var(--hdh))}}
+
+/* スマホ：どうぶつ4つ→ひと2つを次の行に */
+@media(max-width:640px){#n-kind{display:grid;grid-template-columns:repeat(4,max-content);gap:8px}}
+
+/* 丈の長さ */
+#n-len button{display:grid;justify-items:center;padding:4px 12px 6px;font-size:13px}#n-len canvas{width:58px;height:52px}
+#n-tuck button{font-size:14px}
+

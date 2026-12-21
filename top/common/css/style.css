@@ -1833,3 +1833,46 @@ a.tc-me:hover img, a.tc-me:focus-visible img { transform: scale(1.04); }
   .tc-mini--works span, .tc-mini--cre span, .tc-mini--docs span { font-size: 1.05rem; padding: 0.2rem 0.9rem; }
   .tc-me__label { font-size: 1.3rem; padding: 0.4rem 1.4rem; }
 }
+
+/* ===== 1219 スマホ表紙の調整 ===== */
+@media (max-width: 760px) {
+  .tc-cover__circle.p-hero__circle { --c: min(36svh, 62vw); }
+  .tc-cover .p-hero__ring { inset: -12px; }
+  .tc-me__label { bottom: -1.2rem; font-size: 1.2rem; padding: 0.3rem 1.2rem; }
+  .tc-hint { bottom: 1.2rem; width: auto; }
+  .tc-mini--pri { width: 70px; left: 5%; top: 17%; }
+  .tc-mini--soba { width: 60px; right: 6%; top: 19%; }
+  .tc-mini--docs { width: 68px; left: 3%; top: auto; bottom: 10%; }
+  .tc-mini--works { width: 92px; left: 50%; margin-left: -64px; top: auto; bottom: 8.5%; }
+  .tc-mini--cre { width: 74px; right: 2%; top: auto; bottom: 10%; }
+  /* ファスナー横の「NEXT — ○○」：スマホでは歯に重なって読めないので出さない（右上の 01/08 で位置が分かる） */
+  .zc-next { display: none; }
+}
+@media (max-width: 760px) and (max-height: 640px) {
+  .tc-cover__circle.p-hero__circle { --c: min(33svh, 58vw); }
+  .tc-mini--docs { width: 58px; bottom: 9%; }
+  .tc-mini--works { width: 80px; margin-left: -56px; bottom: 8%; }
+  .tc-mini--cre { width: 62px; bottom: 9%; }
+  .tc-mini--pri { width: 60px; }
+  .tc-mini--soba { width: 52px; }
+}
+
+/* TOP Creative：画像の見せる位置 */
+.tc-tiles img.tc-img--kaguwa { transform: scale(1.4); transform-origin: 49% 60%; }
+.tc-tiles a:hover img.tc-img--kaguwa { transform: scale(1.47); }
+
+/* TOP Creative：MIRROVEを大きく＋残りを3×3 */
+.tc-tiles--feat { grid-template-columns: 1.3fr repeat(3, 1fr); }
+.tc-tiles--feat .tc-tiles__big { grid-row: span 3; }
+.tc-tiles--feat .tc-tiles__big a { height: 100%; }
+.tc-tiles--feat .tc-tiles__big img { position: absolute; inset: 0; height: 100%; max-height: none; aspect-ratio: auto; object-position: 50% 55%; }
+.tc-tiles--feat .tc-tiles__big span b { font-size: 1.5rem; }
+@media (max-width: 760px) {
+  .tc-tiles--feat { grid-template-columns: repeat(3, 1fr); }
+  .tc-tiles--feat .tc-tiles__big { grid-row: auto; grid-column: 1 / -1; }
+  .tc-tiles--feat .tc-tiles__big img { position: static; aspect-ratio: 16 / 8; height: auto; max-height: 22vh; object-position: 50% 58%; }
+}
+
+/* Memor Studio：PCのフォト商品とスマホ表示を横に並べる */
+@media (min-width: 760px) { #memor .wd-figs--memor { grid-template-columns: 3fr 1fr 1fr; align-items: start; } #memor .wd-figs--memor .wd-fig--wide { grid-column: 1 / -1; } }
+@media (max-width: 759px) { #memor .wd-figs--memor { grid-template-columns: 1fr 1fr; } #memor .wd-figs--memor figure:nth-child(-n+2) { grid-column: 1 / -1; } }
