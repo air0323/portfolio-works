@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="common/css/style.css">
+  <link rel="stylesheet" href="common/css/style.css?v=11">
 </head>
 <body class="p-sub-page">
 
@@ -41,10 +41,10 @@
       <a class="p-header__logo" href="index.html"><span class="p-header__name">KITA</span><span class="p-header__sub">Portfolio</span></a>
       <nav class="p-header__nav" aria-label="サイト内">
         <a href="index.html#works">Works</a>
-        <a href="index.html#documents">Documents</a>
+        <a href="works/documents.html">Documents</a>
         <a href="index.html#creative">Creative</a>
         <a href="about.html" aria-current="page">About</a>
-        <a href="index.html#skill">Skill</a>
+        <a href="about.html#skill">Skill</a>
         <a href="photo.html">Photo</a>
         <a href="game.html">Game</a>
       </nav>
@@ -54,7 +54,8 @@
     <section class="q-page">
       <div class="wrap">
         <h1 class="r-pagehead"><span class="r-pagehead__en">About</span><span class="r-pagehead__ja">わたしについて</span></h1>
-        <p class="r-statement__text r-statement__text--page">価格や仕様だけでは、決めきれない。<br>そんなお客様の迷いに向き合い、<br><span class="r-hl">選びたくなる理由</span>をつくってきました。</p>
+        <p class="r-statement__text r-statement__text--page"><span class="r-hl">誰かのWAKUWAKU</span>、<br>私の原動力。</p>
+        <figure class="p-aboutillust" id="aboutIllust"><img src="common/img/about_illust.webp?v=2" alt="自己紹介イラスト。海辺の柵にもたれてカメラを持つ喜多と、手書きの紹介。最近はやりの忘れ鼻、鼻炎で利きが悪いのが悩み。歌うのが大好きな口、持ち歌はLiSAちゃんの紅蓮華。タイピングはわりと速いおてて、キーボードのショートカットを愛してやまない。鋭い観察眼、二重になりきれなかったおめめ、まつげは長い。鉄棒できたえた筋肉いまだ健在、子どもの抱っこも余裕。思いたったらすぐ動くあし、でもサイズは22.5cmと小さい。" width="1776" height="1224"><button class="p-aboutillust__zoom" type="button">タップで大きく見る</button></figure>
         <div class="p-about">
           <div class="p-card p-about__intro reveal">
             <img class="p-about__photo" src="common/img/profile.jpg" alt="喜多" width="320" height="320">
@@ -63,6 +64,20 @@
               <p class="p-about__lead">心が動く、その理由を考える。</p>
               <p class="p-about__text">美しいものや、思わず誰かに伝えたくなるものに出会うと、なぜ心を惹かれたのか、その理由まで考えてしまいます。誰に、何を、どのように伝えるか。相手の立場や背景を理解し、さまざまな人の想いをつなぎながら、心を動かす体験を形にしたいと考えています。</p>
             </div>
+          </div>
+
+          <div class="p-card p-about__skill reveal" id="skill">
+            <div class="p-skillhead">
+              <h3 class="p-card__title">Skill<small>スキル・ツール</small></h3>
+              <p class="p-skillhead__links"><a href="index.html#works">実績をみてみる</a><a href="works/documents.html">資料をみてみる</a></p>
+            </div>
+            <dl class="p-skillrows">
+              <div class="p-skillrows__row"><dt>分析</dt><dd class="p-skillrows__body"><p>GA4やヒートマップで離脱の原因を見つけ、カート離脱率を80%から76%へ改善。<b>このサイトのGA4も、一から自分で設定しました。</b></p><ul><li>GA4</li><li>Search Console</li><li>ユーザーローカル</li><li>Excel</li><li>スプレッドシート</li></ul></dd></div>
+              <div class="p-skillrows__row"><dt>広告・集客</dt><dd class="p-skillrows__body"><p>広告の運用だけで終わらせず、LPや商品ページの改善とあわせて成果につなげます。SEOでは、検索された言葉を分析し、コンテンツの改善まで行ってきました。</p><ul><li>Google広告</li><li>Meta広告</li><li>楽天RPP</li><li>Yahoo!アイテムマッチ</li><li>キーワードプランナー</li><li>ラッコキーワード</li><li>Googleトレンド</li></ul></dd></div>
+              <div class="p-skillrows__row"><dt>デザイン</dt><dd class="p-skillrows__body"><p>バナーや特集ページの制作と、商品撮影を実務で6年。企画の意図を、自分の手で形にします。</p><ul><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Canva</li><li>PowerPoint</li></ul></dd></div>
+              <div class="p-skillrows__row"><dt>Web・EC</dt><dd class="p-skillrows__body"><p>Shopify移行のプロジェクトリーダーとして、要件整理から進行管理まで担当。月商約500万円の向上に寄与しました。</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Shopify</li><li>W2Commerce</li></ul></dd></div>
+              <div class="p-skillrows__row"><dt>業務改善・AI</dt><dd class="p-skillrows__body"><p>受注データの整理とRPAによる自動化で、1日約2時間の作業を削減。生成AIは独学で、実務での活用事例を調べてきました。</p><ul><li>RPAロボパットDX</li><li>ChatGPT</li><li>Gemini</li><li>Claude</li></ul></dd></div>
+            </dl>
           </div>
 
           <div class="p-card p-about__career reveal">
@@ -74,27 +89,13 @@
             </ol>
           </div>
 
-          <div class="p-card p-about__skill reveal">
-            <h3 class="p-card__title">Skill<small>スキル・ツール</small></h3>
-            <dl class="p-skills">
-              <div><dt>分析</dt><dd>GA4</dd><dd>Search Console</dd><dd>ユーザーローカル</dd><dd>Excel</dd><dd>スプレッドシート</dd></div>
-              <div><dt>広告・集客</dt><dd>Google広告</dd><dd>Meta広告</dd><dd>楽天RPP</dd><dd>Yahoo!アイテムマッチ</dd><dd>キーワードプランナー</dd><dd>ラッコキーワード</dd><dd>Googleトレンド</dd></div>
-              <div><dt>デザイン</dt><dd>Photoshop</dd><dd>Illustrator</dd><dd>InDesign</dd><dd>Canva</dd><dd>PowerPoint</dd></div>
-              <div><dt>Web・EC</dt><dd>HTML</dd><dd>CSS</dd><dd>JavaScript</dd><dd>Shopify</dd><dd>W2Commerce</dd></div>
-              <div><dt>業務改善・AI</dt><dd>RPAロボパットDX</dd><dd>ChatGPT</dd><dd>Gemini</dd><dd>Claude</dd></div>
-            </dl>
-          </div>
-
           <div class="p-card p-about__fav reveal">
             <h3 class="p-card__title">Favorite<small>好きなこと</small></h3>
-            <ul class="p-fav">
-              <li><img src="common/img/icon/favorite.svg" alt="" width="24" height="24"><span>写真撮影</span></li>
-              <li><img src="common/img/icon/soba.svg" alt="" width="24" height="24"><a href="photo.html#soba">蕎麦巡り</a></li>
-              <li><img src="common/img/icon/game.svg" alt="" width="24" height="24"><span>ゲーム</span></li>
-              <li><img src="common/img/icon/anime.svg" alt="" width="24" height="24"><span>マンガ・アニメ</span></li>
-              <li><img src="common/img/icon/sports.svg" alt="" width="24" height="24"><span>バレーボール</span></li>
-              <li><img src="common/img/icon/favorite.svg" alt="" width="24" height="24"><span>謎解き</span></li>
-            </ul>
+            <div class="p-favs">
+              <section class="p-favs__group"><h4><img src="common/img/icon/game.svg" alt="" width="24" height="24"><span>ゲーム<small>Game</small></span></h4><ul><li>スーパーマリオRPG</li><li>スプラトゥーン3</li><li>バイオハザード</li></ul></section>
+              <section class="p-favs__group"><h4><img src="common/img/icon/anime.svg" alt="" width="24" height="24"><span>マンガ・アニメ<small>Manga / Anime</small></span></h4><ul><li>シャーマンキング</li><li>マクロスF</li><li>名探偵プリキュア</li></ul></section>
+              <section class="p-favs__group"><h4><img src="common/img/icon/favorite.svg" alt="" width="24" height="24"><span>好きなこと<small>Hobby</small></span></h4><ul><li>カラオケ</li><li>子どもと遊ぶこと</li><li><a href="photo.html#soba">蕎麦巡り<img src="common/img/icon/soba.svg" alt="" width="20" height="20"></a></li></ul></section>
+            </div>
           </div>
         </div>
 
@@ -126,7 +127,7 @@
         <p class="r-footer__note">最後までご覧いただき、ありがとうございました。<br>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
       </div>
       <nav class="r-footer__nav" aria-label="フッター">
-        <a href="index.html#works">Works</a><a href="index.html#documents">Documents</a><a href="index.html#creative">Creative</a><a href="about.html">About</a><a href="index.html#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
+        <a href="index.html#works">Works</a><a href="works/documents.html">Documents</a><a href="index.html#creative">Creative</a><a href="about.html">About</a><a href="about.html#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
       </nav>
       <a class="r-footer__top js-pagetop" href="#" aria-label="このページの先頭へ戻る">↑</a>
     </div>
@@ -136,7 +137,27 @@
     </div>
   </footer>
 
-  <script src="common/js/main.js"></script>
+  <!-- 自己紹介イラストの拡大表示（スマホのみ） -->
+  <dialog class="p-illustmodal" id="illustModal" aria-label="自己紹介イラストの拡大表示">
+    <button class="p-illustmodal__close" type="button" aria-label="閉じる">×</button>
+    <div class="p-illustmodal__scroll"><img src="common/img/about_illust.webp?v=2" alt="自己紹介イラスト（拡大）" width="1776" height="1224"></div>
+    <p class="p-illustmodal__hint">横に動かして見られます／タップで閉じる</p>
+  </dialog>
+  <script src="common/js/main.js?v=2"></script>
+  <script>
+    (function () {
+      var fig = document.getElementById('aboutIllust'), dlg = document.getElementById('illustModal');
+      if (!fig || !dlg || !dlg.showModal) return;
+      fig.addEventListener('click', function () {
+        if (!window.matchMedia('(max-width: 760px)').matches) return;
+        dlg.showModal();
+        dlg.querySelector('.p-illustmodal__scroll').scrollLeft = 0;
+        document.documentElement.style.overflow = 'hidden';
+      });
+      dlg.addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+    })();
+  </script>
 </body>
 </html>
 

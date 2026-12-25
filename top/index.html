@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="common/css/style.css">
+  <link rel="stylesheet" href="common/css/style.css?v=11">
 </head>
 <body class="p-top zc-root">
 
@@ -44,7 +44,7 @@
         <header class="tc-nav zc-nav">
           <a class="tc-pill tc-brand" href="#top"><span class="tc-brand__name">KITA</span><span class="tc-brand__sub">Portfolio</span></a>
           <nav class="tc-pill" aria-label="章">
-            <div class="tc-links"><a class="tc-lk" href="#works">Works</a><a class="tc-lk" href="#documents">Documents</a><a class="tc-lk" href="#creative">Creative</a><a class="tc-lk" href="about.html">About</a><a class="tc-lk" href="#skill">Skill</a><a class="tc-lk" href="photo.html">Photo</a><a class="tc-lk" href="game.html">Game</a></div>
+            <div class="tc-links"><a class="tc-lk" href="#works">Works</a><a class="tc-lk" href="works/documents.html" data-ch="documents">Documents</a><a class="tc-lk" href="#creative">Creative</a><a class="tc-lk" href="about.html">About</a><a class="tc-lk" href="about.html#skill" data-ch="skill">Skill</a><a class="tc-lk" href="photo.html">Photo</a><a class="tc-lk" href="game.html">Game</a></div>
             <span class="tc-count" aria-hidden="true"><span id="tcNow">01</span> / <span id="tcAll">08</span></span>
           </nav>
         </header>
@@ -56,7 +56,7 @@
             <div class="zc-body">
             <div class="tc-cover">
               <h1 class="p-hero__title2 tc-par" data-dp="8"><span class="p-hero__kita">KITA</span><span class="p-hero__p">P</span>ortfolio</h1>
-              <div class="tc-cover__circle p-hero__circle tc-par" data-dp="-12"><a class="p-hero__mask tc-me" href="about.html" aria-label="About：わたしについて"><img src="common/img/hero_kita.jpg" alt="カメラを手に、海辺の柵にもたれて立つ喜多" width="1200" height="1200"></a><span class="tc-me__label" aria-hidden="true">About</span><span class="p-hero__ring" aria-hidden="true"></span></div>
+              <div class="tc-cover__circle p-hero__circle tc-par" data-dp="-12"><a class="p-hero__mask tc-me" href="about.html" aria-label="About：わたしについて"><img src="common/img/hero_kita.jpg" alt="カメラを手に、海辺の柵にもたれて立つ喜多" width="1200" height="1200"><span class="tc-me__illust"><img src="common/img/about_illust.webp?v=2" alt="" width="1776" height="1224"></span></a><span class="tc-me__label" aria-hidden="true">About</span><span class="p-hero__ring" aria-hidden="true"></span></div>
               <ul class="tc-minis" aria-label="ほかのページへ">
                   <li class="tc-mini tc-mini--works tc-par" data-dp="-20"><a href="#works"><img src="common/img/biz_ec.jpg" alt="実務での取り組み" width="1200" height="673"><span>Works</span></a></li>
                   <li class="tc-mini tc-mini--cre tc-par" data-dp="18"><a href="#creative"><img src="common/img/swt_kv.jpg" alt="職業訓練・自主制作" width="1600" height="1527"><span>Creative</span></a></li>
@@ -195,11 +195,14 @@
             <div class="zc-body">
             <div class="tc-wrap tc-split">
               <div class="r-label"><p class="r-label__no">05</p><h2 class="r-label__en">Skill</h2><p class="r-label__ja">できること</p></div>
+              <div>
               <dl class="r-skill">
                 <div><dt>分析・企画</dt><dd>GA4や問い合わせ内容から課題を見つけ、施策の優先順位を決めて企画書にまとめます。</dd><dd class="r-skill__tools">GA4・Search Console・Excel・スプレッドシート・PowerPoint</dd></div>
                 <div><dt>デザイン・撮影</dt><dd>ターゲットと伝えたい印象から、キービジュアル・バナー・パッケージをつくります。商品撮影も担当してきました。</dd><dd class="r-skill__tools">Illustrator・Photoshop・InDesign・Canva</dd></div>
                 <div><dt>Web・EC運営</dt><dd>HTML・CSSでのコーディングと、ShopifyでのEC運営・改善。広告運用やRPAによる業務の自動化にも取り組みました。</dd><dd class="r-skill__tools">HTML・CSS・JavaScript・Shopify・Google広告・Meta広告・RPA</dd></div>
               </dl>
+              <a class="tc-btn" href="about.html#skill">スキルをくわしく見る</a>
+              </div>
             </div>
             </div>
           </div>
@@ -241,7 +244,7 @@
         <p class="r-footer__note">最後までご覧いただき、ありがとうございました。<br>職務経歴や連絡先の詳細は、応募書類をご参照ください。</p>
       </div>
       <nav class="r-footer__nav" aria-label="フッター">
-        <a href="#works">Works</a><a href="#documents">Documents</a><a href="#creative">Creative</a><a href="about.html">About</a><a href="#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
+        <a href="#works">Works</a><a href="works/documents.html">Documents</a><a href="#creative">Creative</a><a href="about.html">About</a><a href="about.html#skill">Skill</a><a href="photo.html">Photo</a><a href="game.html">Game</a>
       </nav>
       <a class="r-footer__top js-pagetop" href="#" aria-label="このページの先頭へ戻る">↑</a>
     </div>
@@ -251,7 +254,7 @@
     </div>
   </footer>
 
-  <script src="common/js/main.js"></script>
-  <script src="common/js/zipper.js"></script>
+  <script src="common/js/main.js?v=2"></script>
+  <script src="common/js/zipper.js?v=2"></script>
 </body>
 </html>

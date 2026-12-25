@@ -157,7 +157,7 @@
   var idOf = function (i) { return els[i] ? els[i].id : ''; };
   var setActive = function (a) {
     dots.forEach(function (d, i) { d.setAttribute('aria-current', String(i === a)); });
-    links.forEach(function (l) { l.setAttribute('aria-current', String(l.getAttribute('href') === '#' + idOf(a))); });
+    links.forEach(function (l) { l.setAttribute('aria-current', String((l.getAttribute('data-ch') || l.getAttribute('href').replace(/^#/, '')) === idOf(a))); });
     if (nowEl) nowEl.textContent = (a < 9 ? '0' : '') + (a + 1);
     stage.setAttribute('data-tone', els[a].classList.contains('tc--dark') ? 'dark' : 'light');
     if (idOf(a) === 'documents') pockets.forEach(function (p) { p.classList.add('is-out'); });

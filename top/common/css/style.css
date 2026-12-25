@@ -1876,3 +1876,104 @@ a.tc-me:hover img, a.tc-me:focus-visible img { transform: scale(1.04); }
 /* Memor Studio：PCのフォト商品とスマホ表示を横に並べる */
 @media (min-width: 760px) { #memor .wd-figs--memor { grid-template-columns: 3fr 1fr 1fr; align-items: start; } #memor .wd-figs--memor .wd-fig--wide { grid-column: 1 / -1; } }
 @media (max-width: 759px) { #memor .wd-figs--memor { grid-template-columns: 1fr 1fr; } #memor .wd-figs--memor figure:nth-child(-n+2) { grid-column: 1 / -1; } }
+
+/* 自己紹介イラスト：TOPの丸い写真にホバーすると、円の中で切り替わる（人物の位置と大きさを写真に合わせ、はみ出す文字は円で切る） */
+.p-hero__mask .tc-me__illust { position: absolute; inset: 0; display: block; background: #FFFDF1; opacity: 0; transform-origin: 62% 60%; transition: opacity .35s ease; }
+.p-hero__circle .p-hero__mask .tc-me__illust img { position: absolute; left: 11.60%; top: 10.42%; width: 133.53%; max-width: none; height: auto; animation: none; transform: none; }
+@media (prefers-reduced-motion: no-preference) { .p-hero__mask .tc-me__illust { animation: p-kenburns 14s ease-in-out infinite alternate; } }
+@media (hover: hover) { .p-hero__mask:hover .tc-me__illust { opacity: 1; } }
+.p-hero__mask:focus-visible .tc-me__illust { opacity: 1; }
+/* スマホ・タブレット、幅の狭い画面：表示から0.8秒でイラストに変わり、以後は自動で交互に切り替わる（6s＝1周、.8s＝最初の待ち時間） */
+@media (hover: none), (max-width: 760px) {
+  .p-hero__mask .tc-me__illust { animation: tc-swap 6s linear .8s infinite; }
+}
+@media (hover: none) and (prefers-reduced-motion: no-preference), (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .p-hero__mask .tc-me__illust { animation: p-kenburns 14s ease-in-out infinite alternate, tc-swap 6s linear .8s infinite; }
+}
+@keyframes tc-swap { 0% { opacity: 0; } 5%, 55% { opacity: 1; } 60%, 100% { opacity: 0; } }
+
+/* 自己紹介イラスト：Aboutの見出しの下 */
+.p-aboutillust { margin: 0 0 4.8rem; }
+.p-sub-page .r-pagehead + .r-statement__text--page { margin: 3.2rem 0 4rem; }
+.p-aboutillust img { display: block; width: 100%; height: auto; border: 3px solid #FFEFB8; border-radius: 12px; }
+.p-aboutillust__zoom { display: none; }
+.p-illustmodal { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--blue-deep); }
+.p-illustmodal::backdrop { background: transparent; }
+.p-illustmodal__scroll { display: flex; align-items: center; width: 100%; height: 100%; overflow: auto; overscroll-behavior: contain; }
+.p-illustmodal__scroll img { flex: none; display: block; width: 215vw; max-width: none; height: auto; margin: auto 0; }
+.p-illustmodal__close { position: fixed; z-index: 1; right: 12px; top: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: var(--blue); font-size: 2.4rem; line-height: 1; cursor: pointer; }
+.p-illustmodal__hint { position: fixed; left: 0; right: 0; bottom: 16px; margin: 0; text-align: center; font-size: 1.2rem; color: #fff; pointer-events: none; }
+/* スマホ：タップで画像だけ大きく開く（215vw＝開いたときの大きさ） */
+@media (max-width: 760px) {
+  .p-aboutillust { position: relative; cursor: pointer; }
+  .p-aboutillust__zoom { display: block; margin: 0.8rem auto 0; padding: 0.8rem 2rem; min-height: 44px; border: 1px solid var(--blue); border-radius: 999px; background: #fff; color: var(--blue); font: inherit; font-size: 1.3rem; font-weight: 700; cursor: pointer; }
+}
+
+/* About：スキル（横長・一言コメントつき） */
+.p-about__skill { grid-column: 1 / -1; scroll-margin-top: 88px; }
+@media (max-width: 760px) { .p-about__skill { scroll-margin-top: 76px; } }
+@media (min-width: 900px) { .p-about { grid-template-columns: 3fr 2fr; } .p-about__career, .p-about__fav { grid-column: auto; } }
+.p-skillhead { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem 4rem; margin-bottom: 2rem; }
+.p-skillhead .p-card__title { margin-bottom: 0; }
+.p-skillhead__links { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; }
+.p-skillhead__links a { display: inline-flex; align-items: center; gap: 0.8rem; min-height: 40px; padding: 0 2rem; border: 2px solid var(--accent); border-radius: 999px; background: var(--accent-soft); color: var(--blue); font-size: 1.4rem; font-weight: 700; text-decoration: none; transition: background-color .2s, color .2s; }
+.p-skillhead__links a::after { content: "→"; font-family: var(--en); }
+.p-skillhead__links a:hover, .p-skillhead__links a:focus-visible { background: var(--accent); color: #fff; }
+@media (max-width: 420px) { .p-skillhead__links { width: 100%; gap: 0.8rem; } .p-skillhead__links a { flex: 1; justify-content: center; min-height: 44px; padding: 0 0.6rem; font-size: 1.3rem; white-space: nowrap; } }
+.p-skillrows { margin: 0; }
+.p-skillrows__row { padding: 1.8rem 0; border-top: 1px solid var(--rule); }
+.p-skillrows__row:last-child { padding-bottom: 0; }
+.p-skillrows dt { font-size: 1.5rem; font-weight: 700; color: var(--blue); }
+.p-skillrows__body { margin: 0.6rem 0 0; }
+.p-skillrows__body p { margin: 0; font-size: 1.4rem; line-height: 1.85; }
+.p-skillrows__body ul { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.p-skillrows__body li { padding: 0.2rem 1.2rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--cream); font-size: 1.3rem; }
+@media (min-width: 760px) {
+  .p-skillrows__row { display: grid; grid-template-columns: 13rem 1fr; gap: 2.4rem; }
+  .p-skillrows__body { margin: 0; }
+}
+
+/* About：好きなこと（縦並び） */
+.p-favs { display: grid; gap: 2rem; }
+.p-favs__group h4 { display: flex; align-items: center; gap: 0.8rem; margin: 0 0 0.8rem; padding-bottom: 0.8rem; border-bottom: 1px solid var(--rule); font-size: 1.5rem; font-weight: 700; line-height: 1.3; color: var(--blue); }
+.p-favs__group h4 img { flex: none; width: 2.4rem; height: 2.4rem; }
+.p-favs__group h4 small { display: block; font-family: var(--en); font-size: 1.1rem; font-weight: 500; letter-spacing: .06em; color: var(--ink-soft); }
+.p-favs__group ul { margin: 0; padding: 0; list-style: none; font-size: 1.4rem; line-height: 1.85; }
+.p-favs__group a { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--blue); }
+.p-favs__group a img { width: 2rem; height: 2rem; }
+
+/* スマホ：ハンバーガーメニュー（トップ・下層共通、ヘッダーは1段） */
+.m-burger, .m-menu:not([open]) { display: none; }
+@media (max-width: 760px) {
+  .m-burger { position: relative; flex: none; display: block; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 0; border-radius: 50%; background: #FBF8F1; box-shadow: 0 6px 18px -8px rgba(10, 20, 40, .55), 0 0 0 1.5px rgba(31, 59, 102, .15), inset 0 0 0 3px #FBF8F1, inset 0 0 0 4.5px rgba(217, 160, 63, .75); cursor: pointer; pointer-events: auto; }
+  .m-burger span { position: absolute; left: 13px; width: 18px; height: 2px; border-radius: 2px; background: var(--blue); }
+  .m-burger span:nth-child(1) { top: 15px; }
+  .m-burger span:nth-child(2) { top: 21px; }
+  .m-burger span:nth-child(3) { top: 27px; }
+  .m-burger--close { position: absolute; margin: 0; }
+  .m-burger--close span:nth-child(1), .m-burger--close span:nth-child(2) { top: 21px; transform: rotate(45deg); }
+  .m-burger--close span:nth-child(2) { transform: rotate(-45deg); }
+
+  .has-burger .p-header .p-header__nav, .has-burger .tc-nav nav.tc-pill { display: none; }
+  .has-burger .p-header, .has-burger .tc-nav { padding-top: calc(10px + env(safe-area-inset-top, 0px)); }
+  .has-burger .p-header .p-header__inner { flex-wrap: nowrap; padding: 0 16px; }
+  .has-burger .tc-nav { padding-left: 16px; }
+  .has-burger .p-header .p-header__logo, .has-burger .tc-nav .tc-brand { min-height: 44px; padding: 0 1.6rem; gap: 0.8rem; align-items: center; }
+  .has-burger .p-header .p-header__sub, .has-burger .tc-nav .tc-brand__sub { display: inline; font-size: 1.2rem; }
+
+  .m-menu { width: 100%; max-width: none; max-height: 100dvh; margin: 0; padding: calc(66px + env(safe-area-inset-top, 0px)) 24px 28px; border: 0; border-radius: 0 0 24px 24px; background: var(--cream); color: var(--ink); overflow-y: auto; box-sizing: border-box; }
+  .m-menu::backdrop { background: rgba(19, 40, 74, .55); }
+  .m-menu__list { display: grid; }
+  .m-menu__list a { display: flex; align-items: baseline; gap: 1.4rem; min-height: 52px; padding: 1.2rem 0.8rem; border-bottom: 1.5px dashed rgba(217, 160, 63, .7); box-sizing: border-box; color: var(--ink); text-decoration: none; }
+  .m-menu__list a:last-child { border-bottom: 0; }
+  .m-menu__list b { min-width: 11rem; font-family: var(--en); font-size: 1.8rem; font-weight: 700; }
+  .m-menu__list small { font-size: 1.3rem; color: var(--ink-soft); }
+  .m-menu__list a[aria-current] b { color: var(--accent); }
+  .m-menu__list a[aria-current]::after { content: ""; align-self: center; width: 9px; height: 9px; margin-left: auto; border-radius: 50%; background: var(--stitch); }
+}
+
+/* TOP Skill：背の低いスマホでボタンが切れないように詰める */
+@media (max-width: 760px) and (max-height: 620px) {
+  #skill .r-skill > div { padding-top: 0.8rem; padding-bottom: 0.8rem; }
+  #skill .tc-btn { margin-top: 1.2rem; padding: 0.8rem 2rem; }
+}

@@ -346,3 +346,56 @@ document.querySelectorAll('.js-pagetop').forEach(function (a) {
     try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {}
   });
 });
+
+/* ---------- スマホ：ハンバーガーメニュー（トップ・下層共通） ---------- */
+(function () {
+  var nav = document.querySelector('.p-header__nav, .tc-links');
+  var bar = document.querySelector('.p-header__inner, .tc-nav');
+  var dlg = document.createElement('dialog');
+  if (!nav || !bar || !dlg.showModal) return;
+  var JA = { Works: '実務での取り組み', Documents: '企画書・資料', Creative: '職業訓練・自主制作', About: 'わたしについて', Skill: 'スキル・ツール', Photo: '写真', Game: 'ミニゲーム' };
+  var root = document.documentElement;
+
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'm-burger';
+  btn.setAttribute('aria-label', 'メニューを開く');
+  btn.setAttribute('aria-haspopup', 'dialog');
+  btn.innerHTML = '<span></span><span></span><span></span>';
+  bar.appendChild(btn);
+
+  dlg.className = 'm-menu';
+  dlg.setAttribute('aria-label', 'メニュー');
+  dlg.innerHTML = '<button class="m-burger m-burger--close" type="button" aria-label="メニューを閉じる"><span></span><span></span></button><nav class="m-menu__list" aria-label="サイト内"></nav>';
+  var list = dlg.querySelector('nav');
+  var src = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var items = src.map(function (a) {
+    var name = a.textContent.trim(), n = document.createElement('a');
+    n.href = a.getAttribute('href');
+    n.innerHTML = '<b></b><small></small>';
+    n.firstChild.textContent = name;
+    n.lastChild.textContent = JA[name] || '';
+    n.addEventListener('click', close);
+    list.appendChild(n);
+    return n;
+  });
+  document.body.appendChild(dlg);
+  root.classList.add('has-burger');
+
+  function unlock() { root.style.overflow = ''; }
+  function close() { unlock(); if (dlg.open) dlg.close(); }
+  btn.addEventListener('click', function () {
+    src.forEach(function (a, i) {
+      var c = a.getAttribute('aria-current');
+      if (c && c !== 'false') items[i].setAttribute('aria-current', c); else items[i].removeAttribute('aria-current');
+    });
+    var r = btn.getBoundingClientRect(), x = dlg.querySelector('.m-burger--close');
+    x.style.left = r.left + 'px';
+    x.style.top = r.top + 'px';
+    dlg.showModal();
+    root.style.overflow = 'hidden';
+  });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg || (e.target.closest && e.target.closest('.m-burger--close'))) close(); });
+  dlg.addEventListener('close', unlock);
+  window.matchMedia('(min-width: 761px)').addEventListener('change', close);
+})();
